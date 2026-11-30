@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T01:12:19.002267+00:00",
+  "updatedAt": "2026-11-29T23:56:44.269794+00:00",
   "priorityYear": 2026,
   "sources": [
     "https://vocus.cc/article/6ad8d562fd89780001e98adb",
@@ -9,6 +9,25 @@
   ],
   "note": "候選影片數不等於專訪場次；分段影片可能屬於同一場訪談。原有日期以原頻道 upload_date 為準；11/04 新增兩支依 timestamp 換算台灣發布日期，另保留 youtubeUploadDate。",
   "candidates": [
+    {
+      "id": "JcJWcgoO1Qs",
+      "title": "【#直播中LIVE】 《話時代人物 洋流掀風潮》 鄭弘儀獨家專訪沈伯洋",
+      "displayTitle": "鄭弘儀選後專訪沈伯洋｜洋流回顧與未來規劃",
+      "channel": "話時代人物",
+      "channelId": "UCMjFUtt9nFwMlbzqCTKY3wQ",
+      "uploadDate": "20261129",
+      "publishedAt": "2026-11-29T21:01:07+08:00",
+      "duration": 7284,
+      "url": "https://www.youtube.com/watch?v=JcJWcgoO1Qs",
+      "sourceUrl": "https://www.youtube.com/watch?v=JcJWcgoO1Qs",
+      "referenceUrl": "https://www.youtube.com/watch?v=JcJWcgoO1Qs",
+      "decision": "include",
+      "reason": "使用者指定上架11/29鄭弘儀選後專訪；採原節目頻道完整回放，廣告及前後接續節目另標記。",
+      "spokenLanguage": "zh",
+      "category": "政治與公共事務",
+      "sourceScopeNote": "《話時代人物》原節目頻道2026/11/29選後專訪回放，全長2小時1分24秒。本站整理約00:48至2:00:34的本場節目，六段廣告、台內宣傳及前後接續節目另以時間標記省略；專訪內的新聞插播保留，記者旁白、其他人物發言、主持人提問與沈伯洋回應應分開理解。選情、民調、境外攻擊及他人評語屬節目或受訪者當時說法，未作本站獨立查核；臺北研究院、直播安排與未來參選均依原話的構想、條件與未定狀態呈現。原語言字幕不可用，採原音本機ASR與AI正體中文校對；未完成全篇人工聆聽覆核。",
+      "status": "source-imported"
+    },
     {
       "id": "ahfHpU9mexE",
       "title": "「講下去，台北才會更好」｜你的市長 台北靠3 沈伯洋",
