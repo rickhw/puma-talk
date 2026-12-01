@@ -1,11 +1,9 @@
 {
   "videoId": "Fp1m81qlICg",
-  "views": 166764,
-  "likes": 4647,
+  "views": 166860,
+  "likes": 4645,
   "comments": 243,
-  "fetchedAt": "2026-11-29T00:34:45.301113+00:00",
+  "fetchedAt": "2026-12-01T08:57:40.518050+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] Fp1m81qlICg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

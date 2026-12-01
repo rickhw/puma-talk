@@ -1,11 +1,9 @@
 {
   "videoId": "0E63S8F8KCU",
-  "views": 2955,
+  "views": 2957,
   "likes": 214,
   "comments": 22,
-  "fetchedAt": "2026-11-29T00:35:01.276232+00:00",
+  "fetchedAt": "2026-12-01T08:57:53.047833+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] 0E63S8F8KCU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

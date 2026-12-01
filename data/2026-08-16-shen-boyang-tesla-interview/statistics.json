@@ -1,11 +1,9 @@
 {
   "videoId": "j95rbI8lbfA",
-  "views": 366724,
-  "likes": 12451,
+  "views": 367247,
+  "likes": 12452,
   "comments": 1300,
-  "fetchedAt": "2026-11-29T00:35:01.071282+00:00",
+  "fetchedAt": "2026-12-01T08:57:52.987756+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] j95rbI8lbfA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

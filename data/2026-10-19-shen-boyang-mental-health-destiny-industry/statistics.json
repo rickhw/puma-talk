@@ -1,11 +1,9 @@
 {
   "videoId": "N8xyCixeEYw",
-  "views": 386478,
-  "likes": 7016,
+  "views": 386730,
+  "likes": 7018,
   "comments": 462,
-  "fetchedAt": "2026-11-29T00:34:38.815970+00:00",
+  "fetchedAt": "2026-12-01T08:57:36.151004+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] N8xyCixeEYw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

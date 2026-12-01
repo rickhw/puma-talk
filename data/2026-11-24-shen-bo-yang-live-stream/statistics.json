@@ -1,11 +1,9 @@
 {
   "videoId": "Cf91Wgs6BI8",
-  "views": 822184,
-  "likes": 55381,
-  "comments": 705,
-  "fetchedAt": "2026-11-29T00:34:07.521661+00:00",
+  "views": 827841,
+  "likes": 55357,
+  "comments": 704,
+  "fetchedAt": "2026-12-01T08:57:12.700396+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] Cf91Wgs6BI8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

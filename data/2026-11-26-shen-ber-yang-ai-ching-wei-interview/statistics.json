@@ -1,11 +1,9 @@
 {
   "videoId": "AxVFI_ylxKg",
-  "views": 1841963,
-  "likes": 186457,
+  "views": 1853819,
+  "likes": 186148,
   "comments": 2400,
-  "fetchedAt": "2026-11-29T00:34:04.511189+00:00",
+  "fetchedAt": "2026-12-01T08:57:09.996687+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] AxVFI_ylxKg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

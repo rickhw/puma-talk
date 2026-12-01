@@ -1,11 +1,9 @@
 {
   "videoId": "73iJRVHx780",
-  "views": 1554326,
-  "likes": 32072,
-  "comments": 467,
-  "fetchedAt": "2026-11-29T00:34:32.420304+00:00",
+  "views": 1555478,
+  "likes": 32064,
+  "comments": 462,
+  "fetchedAt": "2026-12-01T08:57:30.359033+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] 73iJRVHx780: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

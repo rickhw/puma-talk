@@ -1,11 +1,9 @@
 {
   "videoId": "165rdiKbNkg",
-  "views": 363390,
-  "likes": 8474,
+  "views": 363442,
+  "likes": 8470,
   "comments": 245,
-  "fetchedAt": "2026-11-29T00:34:35.513757+00:00",
+  "fetchedAt": "2026-12-01T08:57:33.194990+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] 165rdiKbNkg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

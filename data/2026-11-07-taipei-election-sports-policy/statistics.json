@@ -1,11 +1,9 @@
 {
   "videoId": "aiF45NY6iow",
-  "views": 2414648,
-  "likes": 47732,
-  "comments": 622,
-  "fetchedAt": "2026-11-29T00:34:22.624623+00:00",
+  "views": 2415880,
+  "likes": 47710,
+  "comments": 614,
+  "fetchedAt": "2026-12-01T08:57:24.470530+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] aiF45NY6iow: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

@@ -1,11 +1,9 @@
 {
   "videoId": "WvGbTmYP6Gc",
-  "views": 237651,
-  "likes": 3959,
+  "views": 237699,
+  "likes": 3960,
   "comments": 987,
-  "fetchedAt": "2026-11-29T00:34:37.399190+00:00",
+  "fetchedAt": "2026-12-01T08:57:34.435725+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] WvGbTmYP6Gc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

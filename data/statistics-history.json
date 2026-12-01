@@ -322,6 +322,18 @@
       "likesAvailable": 167,
       "fresh": 0,
       "recordedAt": "2026-11-30T01:33:18.021509+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "views": 74000550,
+      "likes": 2069330,
+      "comments": 176022,
+      "commentsAvailable": 168,
+      "videos": 168,
+      "viewsAvailable": 168,
+      "likesAvailable": 167,
+      "fresh": 168,
+      "recordedAt": "2026-12-01T08:58:13.674723+00:00"
     }
   ]
 }

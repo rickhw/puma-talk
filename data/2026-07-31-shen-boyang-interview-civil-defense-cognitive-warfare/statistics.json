@@ -1,11 +1,9 @@
 {
   "videoId": "eKKZun4J9-E",
-  "views": 37250,
+  "views": 37315,
   "likes": 1359,
   "comments": 95,
-  "fetchedAt": "2026-11-29T00:35:02.644347+00:00",
+  "fetchedAt": "2026-12-01T08:57:54.187182+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] eKKZun4J9-E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

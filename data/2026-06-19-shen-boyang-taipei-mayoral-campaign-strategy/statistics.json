@@ -1,11 +1,9 @@
 {
   "videoId": "Pc4hTERkA3E",
-  "views": 107507,
-  "likes": 4315,
+  "views": 107630,
+  "likes": 4314,
   "comments": 230,
-  "fetchedAt": "2026-11-29T00:35:08.408789+00:00",
+  "fetchedAt": "2026-12-01T08:57:57.804815+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] Pc4hTERkA3E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

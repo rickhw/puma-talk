@@ -1,11 +1,9 @@
 {
   "videoId": "qhfD-s251Dk",
-  "views": 15971,
-  "likes": 697,
+  "views": 15974,
+  "likes": 696,
   "comments": 71,
-  "fetchedAt": "2026-11-29T00:35:11.877520+00:00",
+  "fetchedAt": "2026-12-01T08:58:01.234981+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] qhfD-s251Dk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

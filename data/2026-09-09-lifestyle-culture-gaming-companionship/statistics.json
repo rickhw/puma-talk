@@ -1,11 +1,9 @@
 {
   "videoId": "1OvkV6SPS8w",
-  "views": 77377,
-  "likes": 1829,
+  "views": 77492,
+  "likes": 1830,
   "comments": 87,
-  "fetchedAt": "2026-11-29T00:34:56.224136+00:00",
+  "fetchedAt": "2026-12-01T08:57:48.451766+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] 1OvkV6SPS8w: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

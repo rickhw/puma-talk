@@ -1,11 +1,9 @@
 {
   "videoId": "jSGuWCpbS90",
-  "views": 321776,
-  "likes": 6757,
+  "views": 322666,
+  "likes": 6774,
   "comments": 428,
-  "fetchedAt": "2026-11-29T00:35:26.368905+00:00",
+  "fetchedAt": "2026-12-01T08:58:11.342435+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] jSGuWCpbS90: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

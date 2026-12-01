@@ -1,11 +1,9 @@
 {
   "videoId": "MVPhEcDwH5A",
-  "views": 7079,
+  "views": 7152,
   "likes": 210,
   "comments": 63,
-  "fetchedAt": "2026-11-29T00:35:14.994389+00:00",
+  "fetchedAt": "2026-12-01T08:58:03.548311+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] MVPhEcDwH5A: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

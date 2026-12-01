@@ -1,11 +1,9 @@
 {
   "videoId": "Wkjht8rKW4w",
-  "views": 590060,
-  "likes": 10021,
-  "comments": 547,
-  "fetchedAt": "2026-11-29T00:35:26.286797+00:00",
+  "views": 595945,
+  "likes": 10095,
+  "comments": 552,
+  "fetchedAt": "2026-12-01T08:58:11.485439+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] Wkjht8rKW4w: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

@@ -1,11 +1,9 @@
 {
   "videoId": "YlEaWM3NAKs",
-  "views": 265465,
-  "likes": 6546,
-  "comments": 418,
-  "fetchedAt": "2026-11-29T00:34:30.906873+00:00",
+  "views": 268109,
+  "likes": 6600,
+  "comments": 419,
+  "fetchedAt": "2026-12-01T08:57:30.312585+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] YlEaWM3NAKs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

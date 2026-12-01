@@ -1,11 +1,9 @@
 {
   "videoId": "YGkPslUR84c",
-  "views": 662394,
-  "likes": 11450,
-  "comments": 653,
-  "fetchedAt": "2026-11-29T00:34:23.570269+00:00",
+  "views": 676657,
+  "likes": 11583,
+  "comments": 657,
+  "fetchedAt": "2026-12-01T08:57:24.437536+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] YGkPslUR84c: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

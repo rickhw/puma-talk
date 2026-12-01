@@ -689,18 +689,18 @@
   },
   "statistics": {
     "version": 1,
-    "attemptedAt": "2026-11-30T01:18:18.711763+00:00",
-    "completedAt": "2026-11-30T01:33:18.021509+00:00",
+    "attemptedAt": "2026-12-01T08:57:06.997240+00:00",
+    "completedAt": "2026-12-01T08:58:13.674723+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 73495111,
-      "likes": 2063647,
-      "comments": 175700,
+      "views": 74000550,
+      "likes": 2069330,
+      "comments": 176022,
       "commentsAvailable": 168,
       "videos": 168,
       "viewsAvailable": 168,
       "likesAvailable": 167,
-      "fresh": 0
+      "fresh": 168
     }
   },
   "covers": {

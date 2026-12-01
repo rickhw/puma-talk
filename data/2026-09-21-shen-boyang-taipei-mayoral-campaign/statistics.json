@@ -1,11 +1,9 @@
 {
   "videoId": "fJn4-G06gPE",
-  "views": 278791,
-  "likes": 8198,
-  "comments": 662,
-  "fetchedAt": "2026-11-29T00:34:53.356051+00:00",
+  "views": 278987,
+  "likes": 8199,
+  "comments": 649,
+  "fetchedAt": "2026-12-01T08:57:46.422342+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] fJn4-G06gPE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

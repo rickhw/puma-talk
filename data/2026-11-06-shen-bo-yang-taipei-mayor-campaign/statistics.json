@@ -1,11 +1,9 @@
 {
   "videoId": "H-uziOFi3Ug",
-  "views": 716296,
-  "likes": 17120,
-  "comments": 380,
-  "fetchedAt": "2026-11-29T00:34:26.004464+00:00",
+  "views": 716713,
+  "likes": 17119,
+  "comments": 377,
+  "fetchedAt": "2026-12-01T08:57:25.786351+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] H-uziOFi3Ug: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

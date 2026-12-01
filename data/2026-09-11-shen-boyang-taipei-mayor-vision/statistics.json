@@ -1,11 +1,9 @@
 {
   "videoId": "D0CSPTdkIYc",
-  "views": 10041,
-  "likes": 290,
+  "views": 10154,
+  "likes": 292,
   "comments": 24,
-  "fetchedAt": "2026-11-29T00:34:54.625187+00:00",
+  "fetchedAt": "2026-12-01T08:57:47.452052+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] D0CSPTdkIYc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

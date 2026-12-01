@@ -1,11 +1,9 @@
 {
   "videoId": "4R75pgAAYyc",
-  "views": 110876,
-  "likes": 1661,
+  "views": 111015,
+  "likes": 1659,
   "comments": 161,
-  "fetchedAt": "2026-11-29T00:34:10.820849+00:00",
+  "fetchedAt": "2026-12-01T08:57:15.597972+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] 4R75pgAAYyc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }

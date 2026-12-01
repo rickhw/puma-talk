@@ -1,11 +1,9 @@
 {
   "videoId": "G2P3S-4Dmkw",
-  "views": 1338756,
-  "likes": 30398,
+  "views": 1342724,
+  "likes": 30466,
   "comments": 2000,
-  "fetchedAt": "2026-11-29T00:34:44.882210+00:00",
+  "fetchedAt": "2026-12-01T08:57:40.350637+00:00",
   "source": "youtube",
-  "status": "stale",
-  "lastError": "ERROR: [youtube] G2P3S-4Dmkw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-  "attemptedAt": "2026-11-30T01:18:18.711763+00:00"
+  "status": "ok"
 }
