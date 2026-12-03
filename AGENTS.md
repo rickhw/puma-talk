@@ -2,6 +2,12 @@
 
 本文件整理截至 **2026-11-07（Asia/Taipei）** 的對話決策與已完成工作，供另一台電腦／後續 agent 接手。內容是交接快照；數量、排程執行結果與正式版本應再以 repo 及遠端狀態核對。
 
+## 2026-12-03：Go 架構改版分支
+
+`feature/go-server-architecture` 參考 local-investing 的集中資料／Mac 節點分工，新增 Go＋SQLite server、研究閱讀介面、Google 登入、管理排程及 Python／MLX Agent。改版前 tag 為 `pre-go-server-20261203`（`8652494`，已推送）；既有 172 筆影片原稿、校對稿與固定 slug 可匯入，不重跑模型。下方 11/07 的數量是歷史快照。
+
+先讀 [Go server 與 Mac worker 指南](docs/go-server.md)。`data/<slug>/` 仍是歷史種子與靜態工具來源；新節點結果集中於不提交 Git 的 runtime。兩者沒有自動雙向同步。原 `scripts/` 與 Pages 工作流程保留；此分支不代表正式站已切換。新程式驗證除原測試／建置外，加入 `go test -race ./...`、`go vet ./...` 與 Python Agent ↔ Go HTTP 協定測試。
+
 ## 接手先讀與工作方式
 
 1. 先讀本文件、[README.md](README.md)、[資料與 PR 指南](data/README.md)。新增字幕／ASR 再讀 [docs/transcripts.md](docs/transcripts.md)。

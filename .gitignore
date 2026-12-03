@@ -16,3 +16,11 @@ node_modules/
 *.key
 *cookies*.txt
 *.log
+
+# Go coordinator / Python node runtime (never content sources)
+runtime/
+.node/
+*.sqlite3
+*.sqlite3-*
+*.credentials.json
+/puma-server

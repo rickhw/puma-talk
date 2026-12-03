@@ -1,0 +1,7 @@
+httpx>=0.28,<1
+python-dotenv>=1,<2
+yt-dlp[default]>=2026.1
+mlx-lm>=0.30
+mlx-whisper>=0.4
+opencc-python-reimplemented>=0.1.7
+huggingface-hub>=0.34,<3

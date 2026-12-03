@@ -4,12 +4,18 @@
 
 - 網站：https://puma-talk.gtcafe.com/
 - 儲存庫：https://github.com/rickhw/puma-talk
-- 現有 160 支影片版本：分段、完整版、綜藝節目、活動直播與音樂作品各按影片 ID 計數，不等於獨立專訪場次。
-- 純靜態網站，沒有應用程式後端、資料庫服務或 npm 套件依賴。模型只在內容處理階段執行。
+- 現有 172 支影片版本：分段、完整版、綜藝節目、活動直播與音樂作品各按影片 ID 計數，不等於獨立專訪場次。
+- 本分支提供 Go／SQLite server 與原 Python／MLX worker；既有無 npm 套件依賴的靜態建置仍保留。模型只在 Mac 內容處理節點執行。
 
 頂部「所有專訪」右側的「車掃與市政」整理已確認的車掃與市政開講原片，各篇以「車掃」標籤標示。此入口可搭配搜尋、分類與排序；一般專訪僅在談話中提到車掃時，不會因此進入這個活動清單。車掃若只整理聯訪或短講，會在文章來源說明及轉錄紀錄標明節錄／省略範圍，並保留原片時間碼。
 
 頂部「英文報導」連到獨立的 [`/english-press/`](https://puma-talk.gtcafe.com/english-press/) 閱讀索引，提供英文原標題、中文導讀、媒體、原刊日期、類型與原文連結，可搜尋並按媒體、主題、年份及類型篩選。新聞、專訪與評論分別標示；同篇通訊社稿的轉載合併記錄。這份選錄資料保存在 `data/english-press.json`，不計入 YouTube 影片數；完整原文仍由原媒體提供。
+
+## Go server 改版分支
+
+`feature/go-server-architecture` 新增 Go＋SQLite coordinator、研究閱讀介面、Google 登入與 Python／MLX Mac 節點。既有 172 筆資料可保留原稿及固定網址匯入；現有靜態站與 `scripts/` 保留為種子資料工具及備援。正式站尚未因這個分支切換。
+
+啟動、部署、Mac 註冊、資料來源分工及需要準備的主機／OAuth 設定，請見 [Go server 與 Mac worker 指南](docs/go-server.md)。新節點結果集中在 runtime，不會自動寫回 Git 的歷史資料；不要將兩者當成同步來源。
 
 ## 情境與指令索引
 

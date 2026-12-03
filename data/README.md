@@ -57,3 +57,9 @@ Python 的 `scripts/data_store.py` 與 Node.js 的 `scripts/data-store.mjs` 是�
 `dist/data/interviews*.json` 是建置時產生的瀏覽器資料，不提交 Git，也不是提出修正的位置。`dist/`、音訊、模型、下載快取與私人日誌均不提交。
 
 `metadata.json.channelId` 保存可核對的 YouTube 頻道 ID，供排行榜排除沈伯洋官方頻道時使用。舊紀錄缺少 ID 時，僅以確切的「沈伯洋Puma」名稱判定；不因其他媒體名稱含有「官方」而排除。
+
+## Go coordinator 的歷史種子
+
+Go 改版以 `puma-server --import data` 匯入此目錄；同一來源可重跑，已有 ID 的不同文件會報衝突。原始六份 JSON 保存在 server 的 `videos/<id>/legacy/`，不重跑模型，不追補虛構執行耗時。
+
+新節點結果以 server 的 SQLite 與檔案為正式來源，不會自動提交回本目錄。此目錄的 PR 修正仍適用既有靜態站；正式切換後需另協調到 server，不能假設 Git 與 runtime 同步。詳見 [部署與資料指南](../docs/go-server.md)。

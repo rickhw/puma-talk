@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PUMA TALKS｜對話研究室</title>
+    <meta
+      name="description"
+      content="從一場對話，認識沈伯洋。影片、逐字稿、主題與英文報導的民間資料庫。"
+    />
+    <link rel="stylesheet" href="/web/style.css" />
+    <script src="/web/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到內容</a>
+    <aside class="rail">
+      <a class="brand" href="/"
+        ><span class="brand-mark">P<span>・</span></span
+        ><span>PUMA TALKS<small>對話研究室</small></span></a
+      >
+      <p class="rail-label">閱讀資料</p>
+      <nav aria-label="主要導覽">
+        <a href="/#videos" data-route="videos">影片資料庫 <span>↗</span></a
+        ><a href="/#knowledge" data-route="knowledge"
+          >主題探索 <span>↗</span></a
+        ><a href="/#press" data-route="press">英文報導 <span>↗</span></a
+        ><a href="/rankings/views/">專訪排行 <span>↗</span></a>
+      </nav>
+      <nav id="archive-nav" hidden aria-label="原始資料">
+        <a href="/#archive" data-route="archive">原始資料庫 <span>↗</span></a>
+      </nav>
+      <div id="admin-nav" hidden>
+        <p class="rail-label">內容管理</p>
+        <nav aria-label="管理導覽">
+          <a href="/#channels" data-route="channels">頻道與排程</a
+          ><a href="/#nodes" data-route="nodes">分析節點</a
+          ><a href="/#runs" data-route="runs">分析履歷</a>
+        </nav>
+      </div>
+      <div class="rail-bottom">
+        <p>民間整理・非官方網站</p>
+        <p>摘要與逐字稿經 AI 整理，<br />引用請搭配原片核對。</p>
+        <div id="account"></div>
+        <a
+          href="https://github.com/rickhw/puma-talk"
+          target="_blank"
+          rel="noopener"
+          >專案與資料修正 ↗</a
+        >
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <header class="top">
+        <span>公開對話的閱讀與追索</span
+        ><span class="live-label"><i></i> PUMA ARCHIVE</span>
+      </header>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="view"><p class="empty">正在讀取資料…</p></div>
+    </main>
+    <dialog id="enrollment">
+      <h2>註冊分析節點</h2>
+      <p>註冊碼只顯示這次，15 分鐘內有效。請在 Mac 節點上執行：</p>
+      <pre id="enrollment-code"></pre>
+      <button id="close-dialog">已保存，關閉</button>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+# Replace archive.example.com with the new server's hostname.
+archive.example.com {
+    reverse_proxy 127.0.0.1:8080 {
+        header_up Host archive.example.com
+    }
+}
