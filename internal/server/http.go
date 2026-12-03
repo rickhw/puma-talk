@@ -191,6 +191,8 @@ func (s *Server) videos(w http.ResponseWriter, r *http.Request) {
 		}
 		delete(v, "transcript")
 		delete(v, "review")
+		delete(v, "analysis")
+		publicVideo(v)
 		out = append(out, v)
 	}
 	sort.SliceStable(out, func(i, j int) bool {
@@ -238,6 +240,9 @@ func (s *Server) video(w http.ResponseWriter, r *http.Request) {
 	}
 	if who.Writer {
 		v["runs"], _ = s.runRecords(str(v["id"]))
+	}
+	if !who.Writer {
+		publicVideo(v)
 	}
 	respond(w, 200, v)
 }

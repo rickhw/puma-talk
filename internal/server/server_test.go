@@ -326,3 +326,12 @@ func TestStatisticsPreserveFailureAndMissingCounts(t *testing.T) {
 		t.Fatal(stats)
 	}
 }
+
+func TestPublicModelIdentityDoesNotLeakNodePaths(t *testing.T) {
+	v := Object{"article": Object{"provenance": Object{"model": "/private/user/models/real-model", "model_source": Object{"source": "local", "path": "/private/user/models/real-model"}}}}
+	publicVideo(v)
+	p := obj(obj(v["article"])["provenance"])
+	if p["model"] != "real-model" || p["model_source"] != nil {
+		t.Fatal(p)
+	}
+}
