@@ -329,6 +329,9 @@ func (s *Server) files(id string, writer bool) []Object {
 			return nil
 		}
 		rel, _ := filepath.Rel(root, p)
+		if !writer && strings.EqualFold(filepath.ToSlash(rel), "record.json") {
+			return nil
+		}
 		if d.Type()&os.ModeSymlink != 0 {
 			return fs.SkipDir
 		}
@@ -380,6 +383,10 @@ func (s *Server) file(w http.ResponseWriter, r *http.Request) {
 	}
 	name := r.PathValue("name")
 	if (strings.EqualFold(name, "runs") || strings.HasPrefix(strings.ToLower(name), "runs/")) && !who.Writer {
+		problem(w, 403, "分析履歷限管理員")
+		return
+	}
+	if !who.Writer && str(v["artifactRun"]) != "" && strings.EqualFold(name, "record.json") {
 		problem(w, 403, "分析履歷限管理員")
 		return
 	}

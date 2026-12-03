@@ -286,8 +286,12 @@ func (s *Server) complete(w http.ResponseWriter, r *http.Request) {
 	for _, h := range list(analysis["highlights"]) {
 		v := obj(h)
 		end := v["start"]
+		endID := v["segment_end_id"]
+		if endID == nil {
+			endID = v["segment_id"]
+		}
 		for _, seg := range list(transcript["segments"]) {
-			if obj(seg)["id"] == v["segment_end_id"] {
+			if obj(seg)["id"] == endID {
 				end = obj(seg)["end"]
 			}
 		}
@@ -300,7 +304,9 @@ func (s *Server) complete(w http.ResponseWriter, r *http.Request) {
 		if len(keywords) == 0 {
 			category = str(v["category"])
 		}
-		keywords = append(keywords, v["name_zh"])
+		if len(keywords) < 10 && !hasString(keywords, str(v["name_zh"])) {
+			keywords = append(keywords, v["name_zh"])
+		}
 	}
 	cues := []Object{}
 	for _, seg := range list(transcript["segments"]) {

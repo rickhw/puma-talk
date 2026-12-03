@@ -215,6 +215,13 @@ func TestValidatedCompletionAndRejection(t *testing.T) {
 	reader := session(t, s, "reader@example.org")
 	file := request(h, "GET", "/api/videos/4dIMaWvxlug/files/transcript.json", nil, reader)
 	expect(t, file, 200)
+	expect(t, request(h, "GET", "/api/videos/4dIMaWvxlug/files/record.json", nil, reader), 403)
+	detail := document(t, request(h, "GET", "/api/videos/4dIMaWvxlug", nil, reader))
+	for _, f := range list(detail["files"]) {
+		if obj(f)["path"] == "record.json" {
+			t.Fatal("reader can see run audit record")
+		}
+	}
 	article := request(h, "GET", "/interviews/"+str(v["slug"])+"/", nil, "")
 	expect(t, article, 200)
 	if !strings.Contains(article.Body.String(), `property="og:title" content="測試公開對話`) {
