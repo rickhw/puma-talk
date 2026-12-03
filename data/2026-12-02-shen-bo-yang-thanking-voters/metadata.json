@@ -1,0 +1,101 @@
+{
+  "id": "HvVuGfvgnwI",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "【#原音重現】夏莉絲結案了！沈伯洋謝票「又一眼認出夏莉絲的家長」！始終記得家長的陳情…當場大聲暖喊：隨時可以來我們國會辦公室！【94要客訴】",
+  "channel": "94要客訴",
+  "date": "2026-12-02",
+  "sourceUrl": "https://www.youtube.com/watch?v=HvVuGfvgnwI",
+  "metadataStatus": "imported",
+  "channelId": "UC4twJx3tfIIdmnC_zsuP45Q",
+  "title": "謝票沿途互動｜沈伯洋回應家長與民眾",
+  "referenceUrl": "https://www.youtube.com/watch?v=HvVuGfvgnwI",
+  "description": "94要客訴於2026/12/2上架的謝票沿途剪輯，全長12分26秒；實際拍攝日期未核實。本站僅整理00:02–00:21、06:40–06:48及11:33–12:06三處約1分鐘可辨識互動，其餘沿線畫面、背景歌曲、口號及不可靠辨識以省略標記保留原片位置，並不表示省略時段全無談話。家長敘述與沈伯洋回應按現場語境呈現；原標題的個案狀態未作本站法律查核，不推定後續服務或處置已完成。民眾的鼓勵、本人簡短回應與戲院回憶分開理解。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+  "category": "政治與公共事務",
+  "duration": 746,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "language": "zh",
+    "generatedAt": "2026-12-03T00:21:35.289043+00:00",
+    "inputSha256": "e548aa1e7a8f40afce1b8361ee6116087229e64e00cf772d5c5e5e48a7c4931f",
+    "kind": "asr-local",
+    "normalizationSha256": "9b4b0c9d70424859d03aa9ab29be0ee0450a0520ab64a82ffc5a61d809014471",
+    "normalizationNotes": "移除2筆位於未收錄範圍的負長度或空白引擎段，原始引擎輸出另存，其他時間碼不移動。",
+    "rawEngineOutputSha256": "16deedf1459b77f880cb3f1f2dfa6a21692062598ab2370c8e5c4f83891a3358",
+    "audioFormat": "140-3",
+    "audioLanguage": "zh-Hant",
+    "coverage": "selected-speech-ranges",
+    "selectedSpeechRanges": [
+      {
+        "start": 2.26,
+        "end": 21.3
+      },
+      {
+        "start": 400.26,
+        "end": 408.26
+      },
+      {
+        "start": 692.78,
+        "end": 725.78
+      }
+    ],
+    "omittedRanges": [
+      {
+        "start": 0,
+        "end": 2.26,
+        "reason": "僅整理明列談話範圍；本段為其他畫面、音樂、宣傳或未逐句整理的沿線互動，不表示全無談話。",
+        "marker": "［候場、音樂、沿線活動或其他畫面未逐句整理；請觀看原片，本篇僅整理明列談話範圍］"
+      },
+      {
+        "start": 21.3,
+        "end": 400.26,
+        "reason": "僅整理明列談話範圍；本段為其他畫面、音樂、宣傳或未逐句整理的沿線互動，不表示全無談話。",
+        "marker": "［候場、音樂、沿線活動或其他畫面未逐句整理；請觀看原片，本篇僅整理明列談話範圍］"
+      },
+      {
+        "start": 408.26,
+        "end": 692.78,
+        "reason": "僅整理明列談話範圍；本段為其他畫面、音樂、宣傳或未逐句整理的沿線互動，不表示全無談話。",
+        "marker": "［候場、音樂、沿線活動或其他畫面未逐句整理；請觀看原片，本篇僅整理明列談話範圍］"
+      },
+      {
+        "start": 725.78,
+        "end": 746,
+        "reason": "僅整理明列談話範圍；本段為其他畫面、音樂、宣傳或未逐句整理的沿線互動，不表示全無談話。",
+        "marker": "［候場、音樂、沿線活動或其他畫面未逐句整理；請觀看原片，本篇僅整理明列談話範圍］"
+      }
+    ],
+    "uncertainRanges": [
+      {
+        "start": 9.64,
+        "end": 10.74,
+        "reason": "短句語意辨識不清，不猜測原話。"
+      }
+    ],
+    "processingNotes": [
+      "完整原音先執行中文本機ASR，再按本篇明列談話範圍整理；原始引擎輸出及SHA-256另存。",
+      "有英文自動配音衍生字幕者不採用；選擇中文原音，保持原片時間，不重設片段起點。",
+      "多人發言與記者問題分開理解；局部AI修正不記為全篇人工覆核。"
+    ]
+  },
+  "sourceScopeNote": "94要客訴於2026/12/2上架的謝票沿途剪輯，全長12分26秒；實際拍攝日期未核實。本站僅整理00:02–00:21、06:40–06:48及11:33–12:06三處約1分鐘可辨識互動，其餘沿線畫面、背景歌曲、口號及不可靠辨識以省略標記保留原片位置，並不表示省略時段全無談話。家長敘述與沈伯洋回應按現場語境呈現；原標題的個案狀態未作本站法律查核，不推定後續服務或處置已完成。民眾的鼓勵、本人簡短回應與戲院回憶分開理解。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+  "publishedAt": "2026-12-02T11:00:03+08:00",
+  "originalDescription": "#94要客訴 #政論節目 #沈伯洋 #兒虐 #夏莉絲 #謝票 #車掃 #選舉 #陳情 #國會 #民進黨 #選舉 #民主 #台北\n\n《94要客訴》有Instagram囉！快點追蹤起來！\nhttps://www.instagram.com/94politics/\n\n直播節目歡迎大家在聊天室一起互動哦！😊😊👍👍👍❤❤❤💪💪💪\n直播時間為周一至周五中午 12：30 - 13：30 \n YouTube頻道網址下列，歡迎按下小鈴噹支持優質節目！ #並請大家一起訂閱！\nhttp://bit.ly/2SkHCTn\n\n-----------94要客訴主持人-----------\n🚩主持人    \n\n-----------94要客訴小公約-----------\n🚩直播期間可以直接與公眾人物交流\n一起加入聊天室向來賓提問或表達支持！來賓都會看留言喔！\n🚩聊天室可以幹嘛\n說說你的看法，與小編、網友一起互動！\n🚩聊天室不可以幹嘛\n不可以洗版、罵人、侮辱、人身攻擊等不當行為，將會禁言300秒或封鎖其帳號\n\n-----------94要客訴資訊欄-----------\n🚩每週一至五中午12點30分播出【94要客訴】\nhttps://94complain.pse.is/GN68F\n\n-----------友邦連結區-----------\n◎更多即時新聞看這裡！【三立新聞網】：https://www.setn.com\n◎下載【三立新聞網APP】掌握最新直播資訊：https://acts.setn.com/app/\n◎加入【三立新聞網LINE】掌握天下大小事：https://page.line.me/setn?openQrModal=true\n◎訂閱【三立新聞網YT】最新影片搶先看：https://www.youtube.com/@setn\n◎按讚【三立新聞FB】熱門話題一手掌握：https://www.facebook.com/setnews\n◎追蹤【三立新聞網IG】直新聞隨時看：https://www.instagram.com/setnews\n◎追蹤【三立新聞網X】全球時事不漏接：https://twitter.com/taiwannews_setn",
+  "channelUrl": "https://www.youtube.com/channel/UC4twJx3tfIIdmnC_zsuP45Q",
+  "versionType": "motorcade-interaction-clip",
+  "formatTags": [
+    "車掃",
+    "互動剪輯"
+  ],
+  "youtubeMetadata": {
+    "upload_date": "20261202",
+    "timestamp": 1796180403,
+    "release_timestamp": null,
+    "live_status": "not_live"
+  },
+  "contentType": "activity-clip",
+  "recordingDateStatus": "unverified"
+}

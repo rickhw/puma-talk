@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:56:44.269794+00:00",
+  "updatedAt": "2026-12-03T00:26:35.250483+00:00",
   "priorityYear": 2026,
   "sources": [
     "https://vocus.cc/article/6ad8d562fd89780001e98adb",
@@ -9,6 +9,99 @@
   ],
   "note": "候選影片數不等於專訪場次；分段影片可能屬於同一場訪談。原有日期以原頻道 upload_date 為準；11/04 新增兩支依 timestamp 換算台灣發布日期，另保留 youtubeUploadDate。",
   "candidates": [
+    {
+      "id": "HvVuGfvgnwI",
+      "title": "【#原音重現】夏莉絲結案了！沈伯洋謝票「又一眼認出夏莉絲的家長」！始終記得家長的陳情…當場大聲暖喊：隨時可以來我們國會辦公室！【94要客訴】",
+      "displayTitle": "謝票沿途互動｜沈伯洋回應家長與民眾",
+      "channel": "94要客訴",
+      "channelId": "UC4twJx3tfIIdmnC_zsuP45Q",
+      "uploadDate": "20261202",
+      "publishedAt": "2026-12-02T11:00:03+08:00",
+      "duration": 746,
+      "url": "https://www.youtube.com/watch?v=HvVuGfvgnwI",
+      "sourceUrl": "https://www.youtube.com/watch?v=HvVuGfvgnwI",
+      "referenceUrl": "https://www.youtube.com/watch?v=HvVuGfvgnwI",
+      "decision": "include",
+      "reason": "使用者指定上架12/2掃描的四部影片；聯訪、議事發言與活動剪輯分開標示來源及範圍。",
+      "spokenLanguage": "zh",
+      "category": "政治與公共事務",
+      "formatTags": [
+        "車掃",
+        "互動剪輯"
+      ],
+      "sourceScopeNote": "94要客訴於2026/12/2上架的謝票沿途剪輯，全長12分26秒；實際拍攝日期未核實。本站僅整理00:02–00:21、06:40–06:48及11:33–12:06三處約1分鐘可辨識互動，其餘沿線畫面、背景歌曲、口號及不可靠辨識以省略標記保留原片位置，並不表示省略時段全無談話。家長敘述與沈伯洋回應按現場語境呈現；原標題的個案狀態未作本站法律查核，不推定後續服務或處置已完成。民眾的鼓勵、本人簡短回應與戲院回憶分開理解。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "status": "source-imported",
+      "contentType": "activity-clip"
+    },
+    {
+      "id": "HjhCWfkbmTw",
+      "title": "一刀未剪｜「大洋流」再掀入黨熱潮！沈伯洋昔誤會「加入民進黨要考托福」下一句話超臭屁XD 吳沛憶當場大翻白眼：謝囉！｜三立新聞LIVE",
+      "displayTitle": "沈伯洋與吳沛憶對談｜托福、留學生活與日常開箱",
+      "channel": "Taiwan SETNEWS Live  Channel",
+      "channelId": "UC2TuODJhC03pLgd6MpWP0iw",
+      "uploadDate": "20261202",
+      "publishedAt": "2026-12-02T22:45:24+08:00",
+      "duration": 516,
+      "url": "https://www.youtube.com/watch?v=HjhCWfkbmTw",
+      "sourceUrl": "https://www.youtube.com/watch?v=HjhCWfkbmTw",
+      "referenceUrl": "https://www.youtube.com/watch?v=HjhCWfkbmTw",
+      "decision": "include",
+      "reason": "使用者指定上架12/2掃描的四部影片；聯訪、議事發言與活動剪輯分開標示來源及範圍。",
+      "spokenLanguage": "zh",
+      "category": "政治與公共事務",
+      "formatTags": [
+        "活動對談",
+        "剪輯"
+      ],
+      "sourceScopeNote": "三立新聞LIVE於2026/12/2上架的沈伯洋、吳沛憶對談剪輯，全長8分36秒；實際錄影日期未核實，不以本篇上架日當作活動日。本站整理00:00–08:26的可辨識對話，含片頭提要與部分重複內容，片尾宣傳另作時間標記。內容包括咖啡館、考試、留學飲食回憶及贈禮開箱；「入黨考托福」為現場玩笑，不是入黨規定說明。多人回憶、玩笑與轉述不全歸屬沈伯洋；辨識不清的品牌不猜測。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "status": "source-imported",
+      "contentType": "activity-clip"
+    },
+    {
+      "id": "ucY_KgXKrC8",
+      "title": "看看國防預算怎麼審的...藍委拼命刪成零，王定宇、沈伯洋、顧立雄部長接力說明清楚，藍委仍然執意刪到零，主席王義川只好保留...《國會實況》20261202",
+      "displayTitle": "國防預算審查｜王定宇、沈伯洋與顧立雄發言片段",
+      "channel": "王定宇在308高地",
+      "channelId": "UC0M55PPBzb8GaekrA3uO-Sg",
+      "uploadDate": "20261202",
+      "publishedAt": "2026-12-02T17:00:23+08:00",
+      "duration": 608,
+      "url": "https://www.youtube.com/watch?v=ucY_KgXKrC8",
+      "sourceUrl": "https://www.youtube.com/watch?v=ucY_KgXKrC8",
+      "referenceUrl": "https://www.youtube.com/watch?v=ucY_KgXKrC8",
+      "decision": "include",
+      "reason": "使用者指定上架12/2掃描的四部影片；聯訪、議事發言與活動剪輯分開標示來源及範圍。",
+      "spokenLanguage": "zh",
+      "category": "政治與公共事務",
+      "formatTags": [
+        "議事片段"
+      ],
+      "sourceScopeNote": "王定宇在308高地於2026/12/2上架的國防預算審查議事剪輯，全長10分08秒；原頻道標示含王定宇、沈伯洋、顧立雄等人發言。本站整理全片可辨識議事內容，提案刪減意見、委員回應、部會說明與主席裁示須分開理解；並非10分鐘全為沈伯洋發言。DIO測試、採購必要性及無人載具用途屬各發言者當時的論述，保留「有待說明」「保留再議」等條件，不將審查意見改寫為裝備已驗證、預算最終結果或本站軍事評估。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "status": "source-imported",
+      "contentType": "legislative-clip"
+    },
+    {
+      "id": "4dIMaWvxlug",
+      "title": "一刀未剪｜雙城論壇陸委會擬禁上海台辦正副主任來台 沈伯洋重申立場：來訪層級涉不涉國安是關鍵！網傳辦「長輩吃麻糬大賽」 沈伯洋發聲呼籲停止：不該拿來開玩笑｜三立新聞LIVE",
+      "displayTitle": "沈伯洋重返立院聯訪｜雙城論壇與公共議題回應",
+      "channel": "Taiwan SETNEWS Live  Channel",
+      "channelId": "UC2TuODJhC03pLgd6MpWP0iw",
+      "uploadDate": "20261202",
+      "publishedAt": "2026-12-02T12:00:08+08:00",
+      "duration": 492,
+      "url": "https://www.youtube.com/watch?v=4dIMaWvxlug",
+      "sourceUrl": "https://www.youtube.com/watch?v=4dIMaWvxlug",
+      "referenceUrl": "https://www.youtube.com/watch?v=4dIMaWvxlug",
+      "decision": "include",
+      "reason": "使用者指定上架12/2掃描的四部影片；聯訪、議事發言與活動剪輯分開標示來源及範圍。",
+      "spokenLanguage": "zh",
+      "category": "政治與公共事務",
+      "formatTags": [
+        "媒體聯訪"
+      ],
+      "sourceScopeNote": "三立新聞LIVE於2026/12/2上架的立院媒體受訪剪輯，全長8分12秒。本站整理00:00–05:59的受訪內容，含片頭提要與重複問答；後段新聞包與宣傳不逐句整理，保留原片時間。記者問題、沈伯洋對出席率與國安風險的判讀、行程規劃及健康相關說法均按受訪語境呈現，不作本站獨立查核或生活建議。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "status": "source-imported"
+    },
     {
       "id": "JcJWcgoO1Qs",
       "title": "【#直播中LIVE】 《話時代人物 洋流掀風潮》 鄭弘儀獨家專訪沈伯洋",

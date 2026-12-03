@@ -3,6 +3,22 @@
   "format": "per-interview-v1",
   "interviews": [
     {
+      "id": "ucY_KgXKrC8",
+      "slug": "2026-12-02-defense-budget-dio-review"
+    },
+    {
+      "id": "HvVuGfvgnwI",
+      "slug": "2026-12-02-shen-bo-yang-thanking-voters"
+    },
+    {
+      "id": "HjhCWfkbmTw",
+      "slug": "2026-12-02-shen-bo-yang-toefl-study"
+    },
+    {
+      "id": "4dIMaWvxlug",
+      "slug": "2026-12-02-shen-bo-yang-visit-issues"
+    },
+    {
       "id": "JcJWcgoO1Qs",
       "slug": "2026-11-29-shen-po-yang-election-review"
     },
@@ -677,15 +693,15 @@
   ],
   "archive": {
     "version": 1,
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-03"
   },
   "articles": {
     "version": 1,
-    "updatedAt": "2026-11-29T23:58:00.835287+00:00"
+    "updatedAt": "2026-12-03T00:31:09.724660+00:00"
   },
   "editorial": {
     "version": 1,
-    "updatedAt": "2026-11-30T00:00:41.788608+00:00"
+    "updatedAt": "2026-12-03T00:42:06.216609+00:00"
   },
   "statistics": {
     "version": 1,
@@ -693,14 +709,24 @@
     "completedAt": "2026-12-02T15:36:52.075317+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 74181113,
-      "likes": 2071092,
-      "comments": 176170,
-      "commentsAvailable": 168,
-      "videos": 168,
-      "viewsAvailable": 168,
-      "likesAvailable": 167,
-      "fresh": 168
+      "views": 74209143,
+      "likes": 2071644,
+      "comments": 176230,
+      "commentsAvailable": 172,
+      "videos": 172,
+      "viewsAvailable": 172,
+      "likesAvailable": 171,
+      "fresh": 172
+    },
+    "updateScope": {
+      "videoIds": [
+        "4dIMaWvxlug",
+        "ucY_KgXKrC8",
+        "HjhCWfkbmTw",
+        "HvVuGfvgnwI"
+      ],
+      "method": "imported-youtube-metadata",
+      "note": "僅新增四部影片公開數字；取得時間依各片metadata epoch。既有168部保留遠端每日數字、時間與歷史快照。"
     }
   },
   "covers": {

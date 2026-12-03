@@ -55,6 +55,19 @@ test('music articles cite video credits without inventing a spoken transcript',(
   assert.throws(()=>validateArticle({...article,provenance:{...article.provenance,metadataSha256:''}},item),/作品資訊/);
 });
 
+test('legislative and activity clips keep transcript citations without claiming an interview',()=>{
+  for (const [contentType,heading] of [['legislative-clip','議事重點'],['activity-clip','活動重點']]) {
+    const {item,article,archive}=fixture();item.contentType=contentType;
+    const record=mergeArticles(archive,{version:1,articles:[article]}).interviews[0];
+    const html=articleSummaryHTML(record);
+    assert.ok(html.includes('<h3>'+heading+'</h3>')&&html.includes('data-summary-time="10"'));
+    const shared=interviewShareText(record,'https://example.test/clip/');
+    assert.ok(shared.includes(heading)&&shared.includes('完整影片與逐字稿：'));
+    assert.ok(!shared.includes('完整專訪'));
+    assert.deepEqual(record.transcript,item.transcript);
+  }
+});
+
 test('summary content is searchable, rendered as an article, and escaped',()=>{
   const {item,article,archive}=fixture();article.lead+='摘要專屬搜尋詞';article.highlights[0].title='<script>測試</script>';
   article.sourceScopeNote='功能測試：來源的 <script>標示</script> 不可執行。';

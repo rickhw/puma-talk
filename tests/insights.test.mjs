@@ -218,6 +218,7 @@ test('actual homepage shows entry statistics, keyword links and AI copy; about h
   const about=(await render('?view=about')).get('#main').innerHTML;
   assert.ok(about.includes('我們使用 AI 技術校對逐字稿'));
   assert.ok(!about.includes('process-list')&&!about.includes('閱讀器現在就可以試')&&!about.includes('待校對'));
+  const spokenClip=structuredClone(merged.interviews[0]);
   Object.assign(merged.interviews[0],{contentType:'music',transcript:[],transcriptStatus:'pending'});
   merged.interviews[0].article.provenance={coverage:'video-metadata'};
   const music=await render('',true);
@@ -225,6 +226,14 @@ test('actual homepage shows entry statistics, keyword links and AI copy; about h
   assert.ok(music.get('.transcript-panel').innerHTML.includes('音樂影片'));
   assert.ok(!music.has('#transcript-body'));
   assert.ok(music.get('.source-button').innerHTML.includes('觀看音樂影片'));
+  for (const [contentType,label,heading] of [['legislative-clip','議事片段','議事重點'],['activity-clip','活動片段','活動重點']]) {
+    merged.interviews[0]={...structuredClone(spokenClip),contentType};
+    const clip=await render('',true),html=clip.get('#main').innerHTML;
+    assert.ok(html.includes(label)&&html.includes(heading));
+    assert.ok(html.includes('在 YouTube 觀看完整影片'));
+    assert.ok(!html.includes('在 YouTube 觀看完整專訪'));
+    assert.ok(clip.get('#transcript-body').innerHTML.includes('data-share="12.9"'));
+  }
 });
 
 test('ranking links use article slugs, preserve missing comments and escape titles',()=>{

@@ -91,6 +91,10 @@ def main():
                 caption='音樂影片與作品資訊'
             elif item.get('contentType')=='campaign-film':
                 caption='影片重點與旁白節錄'
+            elif item.get('contentType')=='legislative-clip':
+                caption='議事重點與發言節錄'
+            elif item.get('contentType')=='activity-clip':
+                caption='活動重點與談話節錄'
             elif item.get('transcriptProvenance',{}).get('coverage')=='selected-speech-ranges':
                 caption='聯訪重點與談話節錄'
             else:

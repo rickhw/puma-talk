@@ -1,0 +1,58 @@
+{
+  "id": "ucY_KgXKrC8",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "看看國防預算怎麼審的...藍委拼命刪成零，王定宇、沈伯洋、顧立雄部長接力說明清楚，藍委仍然執意刪到零，主席王義川只好保留...《國會實況》20261202",
+  "channel": "王定宇在308高地",
+  "date": "2026-12-02",
+  "sourceUrl": "https://www.youtube.com/watch?v=ucY_KgXKrC8",
+  "metadataStatus": "imported",
+  "channelId": "UC0M55PPBzb8GaekrA3uO-Sg",
+  "title": "國防預算審查｜王定宇、沈伯洋與顧立雄發言片段",
+  "referenceUrl": "https://www.youtube.com/watch?v=ucY_KgXKrC8",
+  "description": "王定宇在308高地於2026/12/2上架的國防預算審查議事剪輯，全長10分08秒；原頻道標示含王定宇、沈伯洋、顧立雄等人發言。本站整理全片可辨識議事內容，提案刪減意見、委員回應、部會說明與主席裁示須分開理解；並非10分鐘全為沈伯洋發言。DIO測試、採購必要性及無人載具用途屬各發言者當時的論述，保留「有待說明」「保留再議」等條件，不將審查意見改寫為裝備已驗證、預算最終結果或本站軍事評估。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+  "category": "政治與公共事務",
+  "duration": 608,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-03T00:21:15.405830+00:00",
+    "inputSha256": "f2918667c9cb7a33fbe8bc6c886ebb061b9e38dba3264ebfe64bf773dedb9818",
+    "rawEngineOutputSha256": "72cdfcebc2b06e9fde579c2e057d1780487741ff2b04508172d80206d33d4a14",
+    "audioFormat": "140",
+    "audioLanguage": null,
+    "coverage": "full-transcript",
+    "selectedSpeechRanges": [
+      {
+        "start": 0,
+        "end": 608
+      }
+    ],
+    "omittedRanges": [],
+    "uncertainRanges": [],
+    "processingNotes": [
+      "完整原音先執行中文本機ASR，再按本篇明列談話範圍整理；原始引擎輸出及SHA-256另存。",
+      "有英文自動配音衍生字幕者不採用；選擇中文原音，保持原片時間，不重設片段起點。",
+      "多人發言與記者問題分開理解；局部AI修正不記為全篇人工覆核。"
+    ]
+  },
+  "sourceScopeNote": "王定宇在308高地於2026/12/2上架的國防預算審查議事剪輯，全長10分08秒；原頻道標示含王定宇、沈伯洋、顧立雄等人發言。本站整理全片可辨識議事內容，提案刪減意見、委員回應、部會說明與主席裁示須分開理解；並非10分鐘全為沈伯洋發言。DIO測試、採購必要性及無人載具用途屬各發言者當時的論述，保留「有待說明」「保留再議」等條件，不將審查意見改寫為裝備已驗證、預算最終結果或本站軍事評估。 原語言字幕不可用，採已確認的中文原音本機ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+  "publishedAt": "2026-12-02T17:00:23+08:00",
+  "originalDescription": "🔥YT頻道 每周一 1930-2000 專題首播/每周四 1930-2000 直播\n➲王定宇 粉絲團：  / wdy19690305  \n➲王定宇 Instagram：  / tingyu_wang1969  \n➲王定宇 Threads：https://www.threads.net/@tingyu_wang1969\n➲王定宇 X ：https://reurl.cc/nv06on\n➲王定宇 立法院質詢發言IVOD：https://ivod.ly.gov.tw/Demand/ListLgl...\n#王定宇在308高地 #王定宇",
+  "channelUrl": "https://www.youtube.com/channel/UC0M55PPBzb8GaekrA3uO-Sg",
+  "versionType": "legislative-discussion-clip",
+  "formatTags": [
+    "議事片段"
+  ],
+  "youtubeMetadata": {
+    "upload_date": "20261202",
+    "timestamp": 1796202023,
+    "release_timestamp": null,
+    "live_status": "not_live"
+  },
+  "contentType": "legislative-clip"
+}

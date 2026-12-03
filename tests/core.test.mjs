@@ -132,7 +132,8 @@ test('static output serves correctly without dependencies or a backend', async (
       assert.equal(item.sourceDataUrl,`https://github.com/rickhw/puma-talk/tree/main/data/${item.slug}/`);
       assert.ok(page.includes(item.sourceDataUrl)&&page.includes('提出修正'));
       const label=item.article.status==='reviewed'?'摘要已校對':'AI 摘要';
-      assert.ok(page.includes(item.contentType==='music'?'作品資訊':'專訪重點')&&page.includes('總結')&&page.includes(label));
+      const heading=({music:'作品資訊','campaign-film':'影片重點','legislative-clip':'議事重點','activity-clip':'活動重點'})[item.contentType]||'專訪重點';
+      assert.ok(page.includes(heading)&&page.includes('總結')&&page.includes(label));
     }
   }
   const directory=interviewPath(publicData.interviews[0]).slice(1,-1);
