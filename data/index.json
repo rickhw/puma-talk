@@ -705,28 +705,18 @@
   },
   "statistics": {
     "version": 1,
-    "attemptedAt": "2026-12-02T15:35:32.679949+00:00",
-    "completedAt": "2026-12-02T15:36:52.075317+00:00",
+    "attemptedAt": "2026-12-03T20:09:45.448160+00:00",
+    "completedAt": "2026-12-03T20:11:16.743011+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 74209143,
-      "likes": 2071644,
-      "comments": 176230,
+      "views": 74355337,
+      "likes": 2072981,
+      "comments": 176099,
       "commentsAvailable": 172,
       "videos": 172,
       "viewsAvailable": 172,
       "likesAvailable": 171,
       "fresh": 172
-    },
-    "updateScope": {
-      "videoIds": [
-        "4dIMaWvxlug",
-        "ucY_KgXKrC8",
-        "HjhCWfkbmTw",
-        "HvVuGfvgnwI"
-      ],
-      "method": "imported-youtube-metadata",
-      "note": "僅新增四部影片公開數字；取得時間依各片metadata epoch。既有168部保留遠端每日數字、時間與歷史快照。"
     }
   },
   "covers": {
