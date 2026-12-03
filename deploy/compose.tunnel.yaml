@@ -1,0 +1,32 @@
+# Run from app home:
+# docker compose -f compose.yaml -f deploy/compose.tunnel.yaml up -d
+# Routes configured in Cloudflare use service URL http://server:8080.
+services:
+  server:
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:?Set the public HTTPS origin in .env}
+      GOOGLE_CLIENT_ID_FILE: /run/secrets/google-sso_client-id
+      GOOGLE_CLIENT_SECRET_FILE: /run/secrets/google-sso_client-secret
+    group_add:
+      - "${PUMA_SECRETS_GID:-1000}"
+    secrets:
+      - google-sso_client-id
+      - google-sso_client-secret
+  tunnel:
+    image: cloudflare/cloudflared:2026.10.7
+    restart: unless-stopped
+    command: ["tunnel", "--no-autoupdate", "--metrics", "0.0.0.0:2000", "run", "--token-file", "/run/secrets/cfn-tunnel-token"]
+    group_add:
+      - "${PUMA_SECRETS_GID:-1000}"
+    secrets:
+      - cfn-tunnel-token
+    depends_on:
+      server:
+        condition: service_healthy
+secrets:
+  google-sso_client-id:
+    file: ./secrets/google-sso_client-id
+  google-sso_client-secret:
+    file: ./secrets/google-sso_client-secret
+  cfn-tunnel-token:
+    file: ./secrets/cfn-tunnel-token

@@ -3,6 +3,7 @@ package main
 import (
 	"context"
 	"flag"
+	"fmt"
 	"github.com/rickhw/puma-talk/internal/server"
 	"log"
 	"net/http"
@@ -18,6 +19,22 @@ func env(k, d string) string {
 		return v
 	}
 	return d
+}
+
+// A declared file is authoritative; unreadable or empty files fail closed.
+func secretSetting(name string) (string, error) {
+	if path := os.Getenv(name + "_FILE"); path != "" {
+		value, err := os.ReadFile(path)
+		if err != nil {
+			return "", fmt.Errorf("cannot read %s_FILE", name)
+		}
+		text := strings.TrimSpace(string(value))
+		if text == "" {
+			return "", fmt.Errorf("%s_FILE is empty", name)
+		}
+		return text, nil
+	}
+	return strings.TrimSpace(os.Getenv(name)), nil
 }
 func main() {
 	addr := flag.String("addr", env("PUMA_ADDR", "127.0.0.1:8080"), "listen address")
@@ -51,7 +68,15 @@ func main() {
 		}
 		return
 	}
-	cfg := server.Config{PublicURL: env("PUBLIC_URL", "http://127.0.0.1:8080"), PublicRead: env("PUBLIC_READ", "true") != "false", WebDir: env("PUMA_WEB_DIR", "web"), StaticDir: env("PUMA_STATIC_DIR", "dist"), WorkerDir: env("PUMA_WORKER_DIR", "worker"), GoogleID: os.Getenv("GOOGLE_CLIENT_ID"), GoogleSecret: os.Getenv("GOOGLE_CLIENT_SECRET"), WriteEmails: strings.Split(os.Getenv("WRITE_EMAILS"), ",")}
+	googleID, e := secretSetting("GOOGLE_CLIENT_ID")
+	if e != nil {
+		log.Fatal(e)
+	}
+	googleSecret, e := secretSetting("GOOGLE_CLIENT_SECRET")
+	if e != nil {
+		log.Fatal(e)
+	}
+	cfg := server.Config{PublicURL: env("PUBLIC_URL", "http://127.0.0.1:8080"), PublicRead: env("PUBLIC_READ", "true") != "false", WebDir: env("PUMA_WEB_DIR", "web"), StaticDir: env("PUMA_STATIC_DIR", "dist"), WorkerDir: env("PUMA_WORKER_DIR", "worker"), GoogleID: googleID, GoogleSecret: googleSecret, WriteEmails: strings.Split(os.Getenv("WRITE_EMAILS"), ",")}
 	app, err := server.New(store, cfg)
 	if err != nil {
 		log.Fatal(err)

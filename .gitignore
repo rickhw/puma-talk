@@ -24,3 +24,7 @@ runtime/
 *.sqlite3-*
 *.credentials.json
 /puma-server
+
+# Host-managed service credentials
+secrets/
+secret/

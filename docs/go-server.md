@@ -147,3 +147,27 @@ docker compose config --quiet
 Go 測試包含角色／CSRF、惡意路徑與來源、重複新增、租約／撤銷、checkpoint、分段校驗、錯誤引文拒絕、有效結果與重複完成、固定模型 revision、排程／DST、非公開內容與完整歷史匯入。前端測試驗證來源轉義、同播放器跳轉與管理頁可見範圍。
 
 正式切換前仍需實際驗收：Google 管理員／唯讀登入、Mac GPU 端到端一部影片、Linux image／持久卷還原、桌面與手機畫面、HTTPS／網域與原文章 OG 擷取。尚未驗收的外部環境不以單元測試代替。
+
+## Cloudflare Tunnel 與檔案 secrets
+
+若主機已備妥 credentials 檔案，可使用獨立的 Compose override；基本本機預覽不必掛載 secrets。檔案請放在 app home 的 `secrets/`，此目錄同時由 Git 與 Docker build context 排除。
+
+```text
+secrets/google-sso_client-id
+secrets/google-sso_client-secret
+secrets/cfn-tunnel-token
+```
+
+`.env` 只保存非機密設定，例如 `PUBLIC_URL=https://archive.example.com`、`WRITE_EMAILS`、`PUMA_HTTP_PORT`（主機 loopback 檢查埠）及 `PUMA_SECRETS_GID`（有權讀取上述檔案的主機群組數字 ID）。Go 直接讀取 `GOOGLE_CLIENT_ID_FILE`／`GOOGLE_CLIENT_SECRET_FILE`；已宣告的檔案不可讀或為空時啟動失敗，不回退使用其他值。cloudflared 使用官方的 [`--token-file`](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/run-parameters/#token-file)，秘密值不會放進容器環境或命令列。
+
+Compose 的本機 file secret 是 bind mount，不依賴 uid／gid／mode 宣告重寫檔案權限。可將 `secrets/` 設為 0700、檔案設為 0640，並讓兩個容器以 `group_add` 加入專用讀取群組。不要將檔案設為所有人可讀，也不要為了讀 secret 改成 root 執行服務。
+
+```sh
+docker compose -f compose.yaml -f deploy/compose.tunnel.yaml build server
+docker compose -f compose.yaml -f deploy/compose.tunnel.yaml run --rm server --import /app/seed/data
+docker compose -f compose.yaml -f deploy/compose.tunnel.yaml up -d
+```
+
+Cloudflare 的公開 hostname 路由設定：service type **HTTP**，service URL **`http://server:8080`**。`server` 是同一 Compose 網路內的服務名稱；主機端映射的埠號不影響這個 URL。HTTP Host Header 保留公開 hostname，或明確設成 `PUBLIC_URL` 的 hostname；不要改成 `server`。OAuth redirect URI 是 `PUBLIC_URL` 加上 `/auth/google/callback`。
+
+可從 server 容器內讀取 `http://tunnel:2000/ready` 核對 Tunnel 連線，再從公開 HTTPS 網域檢查 `/api/health`、影片及登入重新導向。Tunnel 已連線與公開 hostname 已正確路由是不同階段。
