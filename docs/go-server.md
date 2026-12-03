@@ -59,6 +59,7 @@ server 是新節點結果的正式來源。`data/<slug>/` 則保留為歷史種�
 npm test
 npm run build
 go test ./...
+mkdir -p .cache
 go build -o .cache/puma-server ./cmd/puma-server
 .cache/puma-server --data .cache/puma-preview --import data
 .cache/puma-server --data .cache/puma-preview

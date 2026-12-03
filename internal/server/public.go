@@ -15,6 +15,9 @@ func publicProvenance(p Object) {
 	}
 }
 func publicVideo(v Object) Object {
+	if v["error"] != nil {
+		v["error"] = "分析未完成，維護者可查看執行紀錄。"
+	}
 	publicProvenance(obj(obj(v["article"])["provenance"]))
 	publicProvenance(obj(obj(v["analysis"])["provenance"]))
 	return v

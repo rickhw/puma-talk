@@ -328,9 +328,12 @@ func TestStatisticsPreserveFailureAndMissingCounts(t *testing.T) {
 }
 
 func TestPublicModelIdentityDoesNotLeakNodePaths(t *testing.T) {
-	v := Object{"article": Object{"provenance": Object{"model": "/private/user/models/real-model", "model_source": Object{"source": "local", "path": "/private/user/models/real-model"}}}}
+	v := Object{"error": "cannot read /private/user/audio.wav", "article": Object{"provenance": Object{"model": "/private/user/models/real-model", "model_source": Object{"source": "local", "path": "/private/user/models/real-model"}}}}
 	publicVideo(v)
 	p := obj(obj(v["article"])["provenance"])
+	if strings.Contains(str(v["error"]), "/private/") {
+		t.Fatal("private failure path exposed")
+	}
 	if p["model"] != "real-model" || p["model_source"] != nil {
 		t.Fatal(p)
 	}
