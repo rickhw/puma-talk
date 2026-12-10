@@ -1,0 +1,52 @@
+{
+  "videoId": "PmWhVdZf2xM",
+  "slug": "2026-12-09-shen-puma-behind-scenes",
+  "status": "draft",
+  "lead": "這段47秒官方短片記錄沈伯洋在《現在宅知道》相關場合的幕後互動。他說此行要替自己的同仁索取簽名，與現場演員簡短互動並道謝，最後分享同仁計劃在星期六晚上看《跑跑殭丙仁》，邀請觀眾接觸臺灣劇場。實際拍攝日期與對應場次未另行核實。",
+  "highlights": [
+    {
+      "title": "替自己的同仁索取簽名",
+      "text": "沈伯洋說到訪的重要任務是替同仁索取簽名，並解釋有許多同仁希望得到簽名。原片畫面可見現場演員在票券上簽名；索取簽名者與簽名者的角色須分開理解。",
+      "start": 0.0,
+      "end": 5.44,
+      "evidence": "最重要的任務就是要幫我們的員工國福利我們要來要簽名",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "簽名過程的簡短互動",
+      "text": "短片保留雙方互相道謝、說不好意思，以及現場有人笑問「怎麼會變這種場合」的互動。這是索取簽名過程中的片刻花絮，不據此延伸推定雙方已有合作安排。",
+      "start": 8.32,
+      "end": 12.48,
+      "evidence": "謝謝謝謝不會不會可能是這樣對對對真的不好意思",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "分享《跑跑殭丙仁》觀劇安排",
+      "text": "沈伯洋提及很多同仁計劃在星期六晚上觀看《跑跑殭丙仁》，並邀請大家多看臺灣劇場。原片只說星期六，本站不自行補上確切日期、場次或尚未發生的觀劇結果。",
+      "start": 39.8,
+      "end": 43.8,
+      "evidence": "這個是禮拜六晚上我們很多同仁都要去看叫跑跑殭丙仁",
+      "citationStatus": "matched"
+    }
+  ],
+  "conclusion": "這則短片以代同仁索取簽名、現場道謝與分享觀劇安排為主，作為同日長篇節目之外的獨立幕後花絮收錄。劇名依原片字幕核對，相關互動保留在短片的實際範圍內。",
+  "provenance": {
+    "kind": "local-ai-summary",
+    "model": "Qwen3.8-27B-MLX-8bit",
+    "engine": "mlx-lm",
+    "engineVersion": "0.31.3",
+    "promptVersion": "article-summary-v1-dec9-short-visual-check",
+    "generatedAt": "2026-12-10T03:49:09.476744+00:00",
+    "transcriptSha256": "6f2b6c08a643aadeeff613d30f69b144718c22ea5cb447a63a9c7871d4123f26",
+    "inputSegments": 33,
+    "inputBlocks": 1,
+    "coverage": "full-transcript",
+    "editorialAdjustments": {
+      "method": "agent-source-grounding-check",
+      "checkedAt": "2026-12-10T03:57:39.435155+00:00",
+      "note": "核對摘要與原稿的條件、說話者範圍及引證，修正將玩笑當實事、法律意見當結論及中性用字問題；不代表全篇人工聆聽覆核。"
+    },
+    "modelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0"
+  },
+  "sourceScopeNote": "沈伯洋官方頻道於2026/12/9上架的47秒《現在宅知道》相關短片；實際拍攝日期未另行核實。與當天上架的節目P1、P2分別按影片ID收錄，不視為另一場獨立專訪。多人互動、玩笑及節目片段須依語境分開理解。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。 片末劇名依原片燒錄字幕核對為《跑跑殭丙仁》，不是ASR誤辨的遊戲名稱；現場提及的星期六不另推定為拍攝或演出日期。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PmWhVdZf2xM",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "來宅知道最重要的任務？！",
+  "channel": "沈伯洋Puma",
+  "date": "2026-12-09",
+  "sourceUrl": "https://www.youtube.com/watch?v=PmWhVdZf2xM",
+  "metadataStatus": "imported",
+  "channelId": "UC49EKUpNvS_fzdk5SKvipQg",
+  "title": "《現在宅知道》幕後｜代同仁索取簽名與劇場分享",
+  "referenceUrl": "https://www.youtube.com/watch?v=PmWhVdZf2xM",
+  "description": "沈伯洋官方頻道於2026/12/9上架的47秒《現在宅知道》相關短片；實際拍攝日期未另行核實。與當天上架的節目P1、P2分別按影片ID收錄，不視為另一場獨立專訪。多人互動、玩笑及節目片段須依語境分開理解。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。 片末劇名依原片燒錄字幕核對為《跑跑殭丙仁》，不是ASR誤辨的遊戲名稱；現場提及的星期六不另推定為拍攝或演出日期。",
+  "category": "文化與閱讀",
+  "duration": 47,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-10T03:40:22.441061+00:00",
+    "inputSha256": "af90e917009b96352bfafa9f45020eb2e9182b644fdfab5ce8506b3d158cae32",
+    "audioSelector": "bestaudio[language^=zh]",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "sourceCorrections": [
+      {
+        "start": 41.8,
+        "end": 43.8,
+        "before": "叫跑跑薑餅人",
+        "after": "叫跑跑殭丙仁",
+        "basis": "原片約00:40燒錄字幕標示《跑跑殭丙仁》；臺北表演藝術中心節目名稱另核對：https://tpac.org.taipei/program/2061"
+      }
+    ],
+    "rawEngineOutputSha256": "fbcf0632f919cc739092e3880b444d71640e2a03ccbfb21fe27c606cc2fb95ad"
+  },
+  "formatTags": [
+    "活動剪輯"
+  ],
+  "publishedAt": "2026-12-09T22:19:40+08:00",
+  "contentType": "activity-clip"
+}

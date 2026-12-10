@@ -1,0 +1,36 @@
+{
+  "id": "iMVAxstfviE",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "撲馬老師！可以這樣瘋狂表態的嗎？全部的遊戲都有自己的優點，用愛互相理解！｜6tan、鳥屎 Feat. 魯蛋、沈伯洋｜現在宅知道 VOD｜20261209｜P1",
+  "channel": "現在宅知道",
+  "date": "2026-12-09",
+  "sourceUrl": "https://www.youtube.com/watch?v=iMVAxstfviE",
+  "metadataStatus": "imported",
+  "channelId": "UCjVVRPc0WRcjO9ARP0mZ6FQ",
+  "title": "《現在宅知道》上集｜沈伯洋與魯蛋聊遊戲",
+  "referenceUrl": "https://www.youtube.com/watch?v=iMVAxstfviE",
+  "description": "《現在宅知道》頻道於2026/12/9上架的VOD第一段（P1），主持人6tan、鳥屎，來賓魯蛋、沈伯洋。與P2為同場節目的分段影片，分別按影片ID收錄，不計為兩場獨立專訪；節目日期標示20261209，實際錄影日期未另行核實。多人遊戲與動漫談話、個人偏好及現場玩笑分開理解，不將所有發言歸屬沈伯洋。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+  "category": "文化與閱讀",
+  "duration": 5119,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-10T03:41:59.468121+00:00",
+    "inputSha256": "02c032d3dab592d30cfa36c736ba18acb85a1ca8d85cab38e967333f229c698f",
+    "audioSelector": "bestaudio",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb"
+  },
+  "formatTags": [
+    "遊戲對談"
+  ],
+  "publishedAt": "2026-12-09T23:07:04+08:00"
+}

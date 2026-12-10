@@ -1,0 +1,39 @@
+{
+  "id": "tvd9j-ycfR8",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "哇...你是真宅啊（拇指）！從來沒訪過有等身抱枕的來賓捏...｜6tan、鳥屎 Feat. 魯蛋、沈伯洋｜現在宅知道 VOD｜20261209｜P2",
+  "channel": "現在宅知道",
+  "date": "2026-12-09",
+  "sourceUrl": "https://www.youtube.com/watch?v=tvd9j-ycfR8",
+  "metadataStatus": "imported",
+  "channelId": "UCjVVRPc0WRcjO9ARP0mZ6FQ",
+  "title": "《現在宅知道》下集｜沈伯洋與魯蛋聊漫畫、模型",
+  "referenceUrl": "https://www.youtube.com/watch?v=tvd9j-ycfR8",
+  "description": "《現在宅知道》頻道於2026/12/9上架的VOD第二段（P2），主持人6tan、鳥屎，來賓魯蛋、沈伯洋。與P1為同場節目的分段影片，分別按影片ID收錄，不計為兩場獨立專訪；節目日期標示20261209，實際錄影日期未另行核實。多人遊戲與動漫談話、個人偏好及現場玩笑分開理解，不將所有發言歸屬沈伯洋。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+  "category": "文化與閱讀",
+  "duration": 1983,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-10T03:40:58.502609+00:00",
+    "inputSha256": "259f75eeeb54af4746b4f6710b91a3d18af3b1b94e0e343c4205e2eecf774b25",
+    "audioSelector": "bestaudio",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "processingNotes": [
+      "1 筆時間碼或靜音辨識異常已標為待人工確認；詳見本機 normalization.json，原引擎輸出保留。"
+    ]
+  },
+  "formatTags": [
+    "遊戲對談"
+  ],
+  "publishedAt": "2026-12-09T23:42:11+08:00"
+}

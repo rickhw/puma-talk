@@ -3,6 +3,22 @@
   "format": "per-interview-v1",
   "interviews": [
     {
+      "id": "tvd9j-ycfR8",
+      "slug": "2026-12-09-shen-bo-yang-otaku-culture"
+    },
+    {
+      "id": "peoWPR_XHz0",
+      "slug": "2026-12-09-shen-ber-yang-live-donation-rules"
+    },
+    {
+      "id": "iMVAxstfviE",
+      "slug": "2026-12-09-shen-bo-yang-gaming-interview"
+    },
+    {
+      "id": "PmWhVdZf2xM",
+      "slug": "2026-12-09-shen-puma-behind-scenes"
+    },
+    {
       "id": "ucY_KgXKrC8",
       "slug": "2026-12-02-defense-budget-dio-review"
     },
@@ -693,30 +709,30 @@
   ],
   "archive": {
     "version": 1,
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-10"
   },
   "articles": {
     "version": 1,
-    "updatedAt": "2026-12-03T00:31:09.724660+00:00"
+    "updatedAt": "2026-12-10T03:49:09.476798+00:00"
   },
   "editorial": {
     "version": 1,
-    "updatedAt": "2026-12-03T00:42:06.216609+00:00"
+    "updatedAt": "2026-12-10T03:58:23.722356+00:00"
   },
   "statistics": {
     "version": 1,
-    "attemptedAt": "2026-12-09T04:05:50.129045+00:00",
-    "completedAt": "2026-12-09T04:07:03.110491+00:00",
+    "attemptedAt": "2026-12-10T03:56:36.903411+00:00",
+    "completedAt": "2026-12-10T03:56:44.461628+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 74675169,
-      "likes": 2075113,
-      "comments": 176092,
-      "commentsAvailable": 172,
-      "videos": 172,
-      "viewsAvailable": 172,
-      "likesAvailable": 171,
-      "fresh": 172
+      "views": 75151401,
+      "likes": 2096958,
+      "comments": 177784,
+      "commentsAvailable": 176,
+      "videos": 176,
+      "viewsAvailable": 176,
+      "likesAvailable": 175,
+      "fresh": 176
     }
   },
   "covers": {

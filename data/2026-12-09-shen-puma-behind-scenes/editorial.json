@@ -1,0 +1,229 @@
+{
+  "videoId": "PmWhVdZf2xM",
+  "version": "traditional-editorial-v2",
+  "sourceSha256": "6f2b6c08a643aadeeff613d30f69b144718c22ea5cb447a63a9c7871d4123f26",
+  "keywords": [
+    "現在宅知道",
+    "索取簽名",
+    "跑跑殭丙仁",
+    "臺灣劇場",
+    "幕後花絮",
+    "觀劇安排"
+  ],
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 2.64,
+      "text": "今天來宅知道最重要的任務就是要幫我們的員工"
+    },
+    {
+      "start": 2.64,
+      "end": 3.44,
+      "text": "謀福利"
+    },
+    {
+      "start": 3.44,
+      "end": 4.8,
+      "text": "我們要來"
+    },
+    {
+      "start": 4.8,
+      "end": 5.44,
+      "text": "要簽名"
+    },
+    {
+      "start": 8.32,
+      "end": 8.88,
+      "text": "謝謝謝謝"
+    },
+    {
+      "start": 8.88,
+      "end": 10.0,
+      "text": "不會不會"
+    },
+    {
+      "start": 10.0,
+      "end": 10.88,
+      "text": "可能是這樣"
+    },
+    {
+      "start": 10.88,
+      "end": 11.68,
+      "text": "對對對"
+    },
+    {
+      "start": 11.68,
+      "end": 12.48,
+      "text": "真的不好意思"
+    },
+    {
+      "start": 12.48,
+      "end": 13.120000000000001,
+      "text": "不會不會"
+    },
+    {
+      "start": 13.120000000000001,
+      "end": 14.48,
+      "text": "因為他們"
+    },
+    {
+      "start": 14.48,
+      "end": 14.8,
+      "text": "等一下"
+    },
+    {
+      "start": 14.8,
+      "end": 16.080000000000002,
+      "text": "籤人還是可以用吧"
+    },
+    {
+      "start": 16.080000000000002,
+      "end": 17.28,
+      "text": "應該可以"
+    },
+    {
+      "start": 17.28,
+      "end": 18.16,
+      "text": "應該可以嘛"
+    },
+    {
+      "start": 18.16,
+      "end": 18.88,
+      "text": "應該不影響"
+    },
+    {
+      "start": 18.88,
+      "end": 19.44,
+      "text": "應該可以啦"
+    },
+    {
+      "start": 19.44,
+      "end": 20.96,
+      "text": "因為我們有非常多同仁"
+    },
+    {
+      "start": 20.96,
+      "end": 22.56,
+      "text": "都要簽名"
+    },
+    {
+      "start": 22.56,
+      "end": 23.16,
+      "text": "對"
+    },
+    {
+      "start": 23.16,
+      "end": 23.52,
+      "text": "所以"
+    },
+    {
+      "start": 23.52,
+      "end": 23.92,
+      "text": "謝謝大家"
+    },
+    {
+      "start": 23.92,
+      "end": 25.12,
+      "text": "所以這個"
+    },
+    {
+      "start": 25.12,
+      "end": 27.04,
+      "text": "希望能夠得到簽名"
+    },
+    {
+      "start": 27.04,
+      "end": 28.8,
+      "text": "怎麼會變這種場合"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "今天最重要的"
+    },
+    {
+      "start": 30.8,
+      "end": 32.8,
+      "text": "謝謝"
+    },
+    {
+      "start": 32.8,
+      "end": 34.8,
+      "text": "謝謝大家"
+    },
+    {
+      "start": 34.8,
+      "end": 36.8,
+      "text": "任務達成"
+    },
+    {
+      "start": 36.8,
+      "end": 39.8,
+      "text": "歡迎大家多多來看我們臺灣的劇場"
+    },
+    {
+      "start": 39.8,
+      "end": 41.8,
+      "text": "這個是禮拜六晚上我們很多同仁都要去看"
+    },
+    {
+      "start": 41.8,
+      "end": 43.8,
+      "text": "叫跑跑殭丙仁"
+    },
+    {
+      "start": 44.8,
+      "end": 46.601,
+      "text": "謝謝大家"
+    }
+  ],
+  "review": {
+    "method": "ai-proofread",
+    "model": "Qwen3.8-27B-MLX-8bit",
+    "engine": "mlx-lm",
+    "checkedAt": "2026-12-10T03:54:33.872384+00:00",
+    "sourceLanguage": "zh",
+    "displayLanguage": "zh-Hant-TW",
+    "humanReviewed": false,
+    "coverage": "full-transcript",
+    "appliedCorrections": [],
+    "rejectedCorrections": [],
+    "formatRecovery": false,
+    "converter": "opencc-python-reimplemented 0.1.7 / t2s → s2tw (mixed-script normalization)",
+    "keywordSelection": "article-grounded",
+    "keywordInputSha256": "b49ab35033c3010e189a430f8601fc98a99d5417b2efe3b46f595f3b19f5dfe7",
+    "keywordsModel": "Model",
+    "keywordsUpdatedAt": "2026-12-10T03:57:53.258951+00:00",
+    "modelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0",
+    "keywordsModelId": "lmstudio-community/Qwen3.8-27B-MLX-8bit",
+    "keywordsModelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0",
+    "localDisplayCorrections": [
+      {
+        "start": 0.0,
+        "end": 2.64,
+        "before": "今天來這次到最重要的任務就是要幫我們的員工",
+        "after": "今天來宅知道最重要的任務就是要幫我們的員工"
+      },
+      {
+        "start": 2.64,
+        "end": 3.44,
+        "before": "國福利",
+        "after": "謀福利"
+      },
+      {
+        "start": 34.8,
+        "end": 36.8,
+        "before": "任務打成",
+        "after": "任務達成"
+      },
+      {
+        "start": 41.8,
+        "end": 43.8,
+        "before": "叫跑跑僵丙仁",
+        "after": "叫跑跑殭丙仁"
+      }
+    ],
+    "localDisplayCorrectionNote": "依原片燒錄字幕、節目來賓名單與同篇明確語境修正用字；不清楚提問保留註記，原稿與時間碼不變。",
+    "keywordOrthographyNote": "依原片燒錄字幕及官方節目頁保留專名《跑跑殭丙仁》的「殭」字，避免OpenCC通用轉換改成「僵」；刪除不適合主題索引的時間短語。"
+  }
+}

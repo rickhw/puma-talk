@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T00:26:35.250483+00:00",
+  "updatedAt": "2026-12-10T03:42:42.788052+00:00",
   "priorityYear": 2026,
   "sources": [
     "https://vocus.cc/article/6ad8d562fd89780001e98adb",
@@ -9,6 +9,101 @@
   ],
   "note": "候選影片數不等於專訪場次；分段影片可能屬於同一場訪談。原有日期以原頻道 upload_date 為準；11/04 新增兩支依 timestamp 換算台灣發布日期，另保留 youtubeUploadDate。",
   "candidates": [
+    {
+      "id": "PmWhVdZf2xM",
+      "title": "來宅知道最重要的任務？！",
+      "displayTitle": "《現在宅知道》幕後｜代同仁索取簽名與劇場分享",
+      "channel": "沈伯洋Puma",
+      "channelId": "UC49EKUpNvS_fzdk5SKvipQg",
+      "uploadDate": "20261209",
+      "publishedAt": "2026-12-09T22:19:40+08:00",
+      "duration": 47,
+      "url": "https://www.youtube.com/watch?v=PmWhVdZf2xM",
+      "sourceUrl": "https://www.youtube.com/watch?v=PmWhVdZf2xM",
+      "referenceUrl": "https://www.youtube.com/watch?v=PmWhVdZf2xM",
+      "decision": "include",
+      "reason": "使用者指定上架12/9掃描的四部影片；同場分段、本人受訪及官方短片分別保留來源範圍。",
+      "spokenLanguage": "zh",
+      "category": "文化與閱讀",
+      "formatTags": [
+        "活動剪輯"
+      ],
+      "sourceScopeNote": "沈伯洋官方頻道於2026/12/9上架的47秒《現在宅知道》相關短片；實際拍攝日期未另行核實。與當天上架的節目P1、P2分別按影片ID收錄，不視為另一場獨立專訪。多人互動、玩笑及節目片段須依語境分開理解。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。 片末劇名依原片燒錄字幕核對為《跑跑殭丙仁》，不是ASR誤辨的遊戲名稱；現場提及的星期六不另推定為拍攝或演出日期。",
+      "contentType": "activity-clip",
+      "skipSubtitles": true,
+      "audioLanguage": "zh-Hant",
+      "subtitleNote": "公開自動字幕來源為英文自動配音的en-orig及翻譯軌，改由已標示zh-Hant原音進行中文ASR。",
+      "status": "source-imported"
+    },
+    {
+      "id": "peoWPR_XHz0",
+      "title": "一刀未剪｜沈伯洋開心節目直播「抖內突破200萬」！本人驚喊：讓我們有點嚇到…親曝款項未來用途！理性喊話小水滴 直言可能第二三週就沒這麼多關注！｜三立新聞LIVE",
+      "displayTitle": "沈伯洋受訪｜直播捐款用途、申報與修法",
+      "channel": "Taiwan SETNEWS Live  Channel",
+      "channelId": "UC2TuODJhC03pLgd6MpWP0iw",
+      "uploadDate": "20261209",
+      "publishedAt": "2026-12-09T10:00:30+08:00",
+      "duration": 853,
+      "url": "https://www.youtube.com/watch?v=peoWPR_XHz0",
+      "sourceUrl": "https://www.youtube.com/watch?v=peoWPR_XHz0",
+      "referenceUrl": "https://www.youtube.com/watch?v=peoWPR_XHz0",
+      "decision": "include",
+      "reason": "使用者指定上架12/9掃描的四部影片；同場分段、本人受訪及官方短片分別保留來源範圍。",
+      "spokenLanguage": "zh",
+      "category": "政治與公共事務",
+      "formatTags": [
+        "媒體聯訪"
+      ],
+      "sourceScopeNote": "三立新聞LIVE於2026/12/9上架的14分13秒本人受訪片段；本站按影片上架日記錄，實際受訪日期未另行核實。提問與本人回應分開呈現，捐款用途、申報與修法意見屬受訪當時說法，不等同本站對法律適用或收支完成情形的查核。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "skipSubtitles": true,
+      "audioLanguage": "zh-Hant",
+      "subtitleNote": "公開自動字幕來源為英文自動配音的en-orig及翻譯軌，改由已標示zh-Hant原音進行中文ASR。",
+      "status": "source-imported"
+    },
+    {
+      "id": "tvd9j-ycfR8",
+      "title": "哇...你是真宅啊（拇指）！從來沒訪過有等身抱枕的來賓捏...｜6tan、鳥屎 Feat. 魯蛋、沈伯洋｜現在宅知道 VOD｜20261209｜P2",
+      "displayTitle": "《現在宅知道》下集｜沈伯洋與魯蛋聊漫畫、模型",
+      "channel": "現在宅知道",
+      "channelId": "UCjVVRPc0WRcjO9ARP0mZ6FQ",
+      "uploadDate": "20261209",
+      "publishedAt": "2026-12-09T23:42:11+08:00",
+      "duration": 1983,
+      "url": "https://www.youtube.com/watch?v=tvd9j-ycfR8",
+      "sourceUrl": "https://www.youtube.com/watch?v=tvd9j-ycfR8",
+      "referenceUrl": "https://www.youtube.com/watch?v=tvd9j-ycfR8",
+      "decision": "include",
+      "reason": "使用者指定上架12/9掃描的四部影片；同場分段、本人受訪及官方短片分別保留來源範圍。",
+      "spokenLanguage": "zh",
+      "category": "文化與閱讀",
+      "formatTags": [
+        "遊戲對談"
+      ],
+      "sourceScopeNote": "《現在宅知道》頻道於2026/12/9上架的VOD第二段（P2），主持人6tan、鳥屎，來賓魯蛋、沈伯洋。與P1為同場節目的分段影片，分別按影片ID收錄，不計為兩場獨立專訪；節目日期標示20261209，實際錄影日期未另行核實。多人遊戲與動漫談話、個人偏好及現場玩笑分開理解，不將所有發言歸屬沈伯洋。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "status": "source-imported"
+    },
+    {
+      "id": "iMVAxstfviE",
+      "title": "撲馬老師！可以這樣瘋狂表態的嗎？全部的遊戲都有自己的優點，用愛互相理解！｜6tan、鳥屎 Feat. 魯蛋、沈伯洋｜現在宅知道 VOD｜20261209｜P1",
+      "displayTitle": "《現在宅知道》上集｜沈伯洋與魯蛋聊遊戲",
+      "channel": "現在宅知道",
+      "channelId": "UCjVVRPc0WRcjO9ARP0mZ6FQ",
+      "uploadDate": "20261209",
+      "publishedAt": "2026-12-09T23:07:04+08:00",
+      "duration": 5119,
+      "url": "https://www.youtube.com/watch?v=iMVAxstfviE",
+      "sourceUrl": "https://www.youtube.com/watch?v=iMVAxstfviE",
+      "referenceUrl": "https://www.youtube.com/watch?v=iMVAxstfviE",
+      "decision": "include",
+      "reason": "使用者指定上架12/9掃描的四部影片；同場分段、本人受訪及官方短片分別保留來源範圍。",
+      "spokenLanguage": "zh",
+      "category": "文化與閱讀",
+      "formatTags": [
+        "遊戲對談"
+      ],
+      "sourceScopeNote": "《現在宅知道》頻道於2026/12/9上架的VOD第一段（P1），主持人6tan、鳥屎，來賓魯蛋、沈伯洋。與P2為同場節目的分段影片，分別按影片ID收錄，不計為兩場獨立專訪；節目日期標示20261209，實際錄影日期未另行核實。多人遊戲與動漫談話、個人偏好及現場玩笑分開理解，不將所有發言歸屬沈伯洋。 原語言字幕不可用或來源不適合中文原音，採中文原音本機Whisper ASR與AI正體中文校對；保留原始引擎輸出，未完成全篇人工聆聽覆核。",
+      "status": "source-imported"
+    },
     {
       "id": "HvVuGfvgnwI",
       "title": "【#原音重現】夏莉絲結案了！沈伯洋謝票「又一眼認出夏莉絲的家長」！始終記得家長的陳情…當場大聲暖喊：隨時可以來我們國會辦公室！【94要客訴】",
