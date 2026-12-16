@@ -721,13 +721,13 @@
   },
   "statistics": {
     "version": 1,
-    "attemptedAt": "2026-12-15T14:39:35.113504+00:00",
-    "completedAt": "2026-12-15T14:40:51.761831+00:00",
+    "attemptedAt": "2026-12-16T08:55:14.184940+00:00",
+    "completedAt": "2026-12-16T08:56:15.281829+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 76149161,
-      "likes": 2118082,
-      "comments": 179650,
+      "views": 76194811,
+      "likes": 2118679,
+      "comments": 179674,
       "commentsAvailable": 176,
       "videos": 176,
       "viewsAvailable": 176,
