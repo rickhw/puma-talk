@@ -3,6 +3,14 @@
   "format": "per-interview-v1",
   "interviews": [
     {
+      "id": "5AWG40cAv4k",
+      "slug": "2026-12-16-shen-bo-yang-cognitive-warfare"
+    },
+    {
+      "id": "Dc3v4meTGgw",
+      "slug": "2026-12-15-gunpla-models-social-trust-games"
+    },
+    {
       "id": "tvd9j-ycfR8",
       "slug": "2026-12-09-shen-bo-yang-otaku-culture"
     },
@@ -709,30 +717,30 @@
   ],
   "archive": {
     "version": 1,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-17"
   },
   "articles": {
     "version": 1,
-    "updatedAt": "2026-12-10T03:49:09.476798+00:00"
+    "updatedAt": "2026-12-17T06:26:17.454539+00:00"
   },
   "editorial": {
     "version": 1,
-    "updatedAt": "2026-12-10T03:58:23.722356+00:00"
+    "updatedAt": "2026-12-17T06:34:04.810772+00:00"
   },
   "statistics": {
     "version": 1,
     "attemptedAt": "2026-12-17T00:54:30.086914+00:00",
-    "completedAt": "2026-12-17T00:55:47.674937+00:00",
+    "completedAt": "2026-12-17T06:20:39.380527+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 76223831,
-      "likes": 2118887,
-      "comments": 179577,
-      "commentsAvailable": 176,
-      "videos": 176,
-      "viewsAvailable": 176,
-      "likesAvailable": 175,
-      "fresh": 176
+      "views": 77750716,
+      "likes": 2225100,
+      "comments": 181946,
+      "commentsAvailable": 178,
+      "videos": 178,
+      "viewsAvailable": 178,
+      "likesAvailable": 177,
+      "fresh": 178
     }
   },
   "covers": {

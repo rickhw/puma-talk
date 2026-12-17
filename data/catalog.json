@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:42:42.788052+00:00",
+  "updatedAt": "2026-12-17T06:22:49.676081+00:00",
   "priorityYear": 2026,
   "sources": [
     "https://vocus.cc/article/6ad8d562fd89780001e98adb",
@@ -9,6 +9,55 @@
   ],
   "note": "候選影片數不等於專訪場次；分段影片可能屬於同一場訪談。原有日期以原頻道 upload_date 為準；11/04 新增兩支依 timestamp 換算台灣發布日期，另保留 youtubeUploadDate。",
   "candidates": [
+    {
+      "id": "5AWG40cAv4k",
+      "title": "沈伯洋專訪！中共認知戰升級！你看不到的假訊息才最可怕？疑美論、國防預算與台灣國安危機",
+      "displayTitle": "沈伯洋專訪！中共認知戰升級！你看不到的假訊息才最可怕？",
+      "category": "國際與安全",
+      "channel": "新聞硬邦邦",
+      "channelId": "UCvxAFXrEKqjfgCUCXkITVng",
+      "uploadDate": "20261216",
+      "duration": 2037,
+      "url": "https://www.youtube.com/watch?v=5AWG40cAv4k",
+      "sourceUrl": "https://www.youtube.com/watch?v=5AWG40cAv4k",
+      "referenceUrl": "https://www.youtube.com/watch?v=5AWG40cAv4k",
+      "decision": "include",
+      "reason": "依本週掃描結果指定上架原始影片。",
+      "sourceScopeNote": "《新聞硬邦邦》與《華盛頓時報》合作的專訪，由新聞硬邦邦頻道上架。上架日期依原片公開時間戳換算為台灣時間，錄影日期未另行核實。原頻道字幕含中英雙語，逐字稿保留中文。",
+      "formatTags": [
+        "媒體專訪"
+      ],
+      "spokenLanguage": "zh",
+      "audioLanguage": "zh-Hant",
+      "publishedAt": "2026-12-16T07:15:11+08:00",
+      "status": "source-imported"
+    },
+    {
+      "id": "Dc3v4meTGgw",
+      "title": "組好的模型真的不能放那嗎｜Happy ㄅ‘s Day",
+      "displayTitle": "《Happy ㄅ’s Day》第 2 集｜組好的模型真的不能放那嗎",
+      "category": "文化與閱讀",
+      "channel": "沈伯洋Puma",
+      "channelId": "UC49EKUpNvS_fzdk5SKvipQg",
+      "uploadDate": "20261215",
+      "duration": 5630,
+      "url": "https://www.youtube.com/watch?v=Dc3v4meTGgw",
+      "sourceUrl": "https://www.youtube.com/watch?v=Dc3v4meTGgw",
+      "referenceUrl": "https://www.youtube.com/watch?v=Dc3v4meTGgw",
+      "decision": "include",
+      "reason": "依本週掃描結果指定上架原始影片。",
+      "sourceScopeNote": "沈伯洋 Puma 官方頻道的個人直播第 2 集，於台灣時間 2026 年 12 月 15 日播出。逐字稿以官方回放的中文原音做語音辨識，未經全篇人工聆聽覆核。約前 5 分半鐘的候場辨識文字不可靠，稿內保留時間標記。",
+      "formatTags": [
+        "個人直播"
+      ],
+      "spokenLanguage": "zh",
+      "audioLanguage": "zh-Hant",
+      "skipSubtitles": true,
+      "subtitleNote": "公開字幕只有聊天室及由英文軌衍生的自動翻譯；採用繁體中文標記的原始音軌。",
+      "liveStartedAt": "2026-12-15T20:32:38+08:00",
+      "publishedAt": "2026-12-15T22:10:47+08:00",
+      "status": "source-imported"
+    },
     {
       "id": "PmWhVdZf2xM",
       "title": "來宅知道最重要的任務？！",

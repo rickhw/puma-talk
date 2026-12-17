@@ -1,0 +1,48 @@
+{
+  "id": "Dc3v4meTGgw",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "組好的模型真的不能放那嗎｜Happy ㄅ‘s Day",
+  "channel": "沈伯洋Puma",
+  "date": "2026-12-15",
+  "sourceUrl": "https://www.youtube.com/watch?v=Dc3v4meTGgw",
+  "metadataStatus": "imported",
+  "channelId": "UC49EKUpNvS_fzdk5SKvipQg",
+  "title": "《Happy ㄅ’s Day》第 2 集｜組好的模型真的不能放那嗎",
+  "referenceUrl": "https://www.youtube.com/watch?v=Dc3v4meTGgw",
+  "description": "沈伯洋 Puma 官方頻道的個人直播第 2 集，於台灣時間 2026 年 12 月 15 日播出。逐字稿以官方回放的中文原音做語音辨識，未經全篇人工聆聽覆核。約前 5 分半鐘的候場辨識文字不可靠，稿內保留時間標記。",
+  "category": "文化與閱讀",
+  "duration": 5630,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-17T06:22:13.286724+00:00",
+    "inputSha256": "4e04a21dc0ddd83c4764a8b1eaa13d3292ee6fec43719da8c23f5c20a9e11c06",
+    "audioSelector": "bestaudio[language^=zh]",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "processingNotes": [
+      "1 筆時間碼或靜音辨識異常已標為待人工確認；詳見本機 normalization.json，原引擎輸出保留。"
+    ],
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "rawEngineOutputSha256": "df5a8c23ea7843144375a5aee51cf025f69018311fb6c8f03e883ab628eb6e3e",
+    "omittedRanges": [
+      {
+        "start": 0.0,
+        "end": 329.98,
+        "reason": "候場時段僅產生與節目無關的重複辨識文字，保留時間範圍及原始辨識指紋。"
+      }
+    ]
+  },
+  "publishedAt": "2026-12-15T22:10:47+08:00",
+  "formatTags": [
+    "個人直播"
+  ],
+  "liveStartedAt": "2026-12-15T20:32:38+08:00"
+}
