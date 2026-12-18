@@ -1,0 +1,37 @@
+{
+  "id": "ogmBa2fuUOY",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "選後新計畫「每周二直播」　沈伯洋親曝內容規劃：多多陪伴大家｜#全民話燒",
+  "channel": "全民話燒",
+  "date": "2026-12-08",
+  "sourceUrl": "https://www.youtube.com/watch?v=ogmBa2fuUOY",
+  "metadataStatus": "imported",
+  "channelId": "UC509MeWZhuAuqXaJPraaZtw",
+  "title": "沈伯洋聯訪｜每週直播與選後活動規劃",
+  "referenceUrl": "https://www.youtube.com/watch?v=ogmBa2fuUOY",
+  "description": "民視《全民話燒》上架的媒體聯訪，包含記者提問與沈伯洋回應，依原片範圍整理。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。",
+  "category": "政治與公共事務",
+  "duration": 557,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-18T02:28:29.562727+00:00",
+    "inputSha256": "113b9ba66877e9b72cee5e2e137a6e6154bf8964b6f78e928597d7dc3886880f",
+    "audioSelector": "bestaudio[language^=zh]",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "rawEngineOutputSha256": "11df20eabcdfbb1631572fb5a1cdf3c45a8a77bb392191ff1315e7c8c10b67f3"
+  },
+  "publishedAt": "2026-12-08T15:15:12+08:00",
+  "formatTags": [
+    "媒體聯訪"
+  ]
+}

@@ -11,6 +11,14 @@
       "slug": "2026-12-15-gunpla-models-social-trust-games"
     },
     {
+      "id": "BB96-cJFfz8",
+      "slug": "2026-12-13-shen-bo-yang-post-election-interview"
+    },
+    {
+      "id": "M9JbOCYWCIw",
+      "slug": "2026-12-11-shen-bo-yang-live-streaming"
+    },
+    {
       "id": "tvd9j-ycfR8",
       "slug": "2026-12-09-shen-bo-yang-otaku-culture"
     },
@@ -25,6 +33,14 @@
     {
       "id": "PmWhVdZf2xM",
       "slug": "2026-12-09-shen-puma-behind-scenes"
+    },
+    {
+      "id": "ogmBa2fuUOY",
+      "slug": "2026-12-08-shen-ber-yang-post-election-live"
+    },
+    {
+      "id": "b61veBj9mmc",
+      "slug": "2026-12-08-happy-b-day-live-stream"
     },
     {
       "id": "ucY_KgXKrC8",
@@ -717,30 +733,30 @@
   ],
   "archive": {
     "version": 1,
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   "articles": {
     "version": 1,
-    "updatedAt": "2026-12-17T06:26:17.454539+00:00"
+    "updatedAt": "2026-12-18T02:33:12.984827+00:00"
   },
   "editorial": {
     "version": 1,
-    "updatedAt": "2026-12-17T06:34:04.810772+00:00"
+    "updatedAt": "2026-12-18T02:37:19.260985+00:00"
   },
   "statistics": {
     "version": 1,
     "attemptedAt": "2026-12-17T22:46:17.417262+00:00",
-    "completedAt": "2026-12-17T22:47:25.373373+00:00",
+    "completedAt": "2026-12-18T02:27:34.294435+00:00",
     "timezone": "Asia/Taipei",
     "totals": {
-      "views": 77846329,
-      "likes": 2227217,
-      "comments": 182213,
-      "commentsAvailable": 178,
-      "videos": 178,
-      "viewsAvailable": 178,
-      "likesAvailable": 177,
-      "fresh": 178
+      "views": 79605566,
+      "likes": 2350115,
+      "comments": 186144,
+      "commentsAvailable": 182,
+      "videos": 182,
+      "viewsAvailable": 182,
+      "likesAvailable": 181,
+      "fresh": 182
     }
   },
   "covers": {

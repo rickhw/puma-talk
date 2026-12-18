@@ -1,0 +1,48 @@
+{
+  "id": "M9JbOCYWCIw",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "直播／直播收200萬抖內爭議延燒　沈伯洋立院最新回應｜20261211",
+  "channel": "鏡新聞",
+  "date": "2026-12-11",
+  "sourceUrl": "https://www.youtube.com/watch?v=M9JbOCYWCIw",
+  "metadataStatus": "imported",
+  "channelId": "UC4LjkybVKXCDlneVXlKAbmw",
+  "title": "沈伯洋立院聯訪｜直播贊助與年度代表字「洋」",
+  "referenceUrl": "https://www.youtube.com/watch?v=M9JbOCYWCIw",
+  "description": "鏡新聞在立法院的媒體聯訪回放，含記者提問與現場等候。發言依原片脈絡呈現。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。約 3:19 至 9:41 音訊辨識不可靠，稿內保留時間標記。",
+  "category": "政治與公共事務",
+  "duration": 1819,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-18T02:28:20.263076+00:00",
+    "inputSha256": "573706ed59c4bfd511d5ccbc24c56b7cdceadbeb977a503742c64ee58a232d71",
+    "audioSelector": "bestaudio[language^=zh]",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "processingNotes": [
+      "7 筆時間碼或靜音辨識異常已標為待人工確認；詳見本機 normalization.json，原引擎輸出保留。"
+    ],
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "rawEngineOutputSha256": "e92b73318b8a64c2168673ce77f50cd835f642cbf3d5fd7a4e0b3eec0b951098",
+    "omittedRanges": [
+      {
+        "start": 199.4,
+        "end": 580.54,
+        "reason": "聯訪回放中此範圍多為不連貫或重複的辨識文字，保留時間範圍及原始辨識指紋。"
+      }
+    ]
+  },
+  "publishedAt": "2026-12-11T10:06:28+08:00",
+  "formatTags": [
+    "媒體聯訪"
+  ],
+  "liveStartedAt": "2026-12-11T09:30:22+08:00"
+}

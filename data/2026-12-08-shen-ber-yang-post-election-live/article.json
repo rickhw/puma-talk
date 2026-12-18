@@ -1,0 +1,55 @@
+{
+  "videoId": "ogmBa2fuUOY",
+  "slug": "2026-12-08-shen-ber-yang-post-election-live",
+  "status": "draft",
+  "lead": "民視《全民話燒》收錄沈伯洋在立法院受訪的片段。記者詢問選後直播、台北研究院和實體活動，他也談到社群瀏覽量、護理人員的職場環境，以及財政紀律。",
+  "highlights": [
+    {
+      "title": "每週直播分享閱讀與生活",
+      "text": "沈伯洋說，直播可以陪伴選後的支持者，他準備分享書籍、讀書經驗以及接觸不同產業的見聞。節目初期以自己主持為主。",
+      "start": 17.38,
+      "end": 20.16,
+      "evidence": "我覺得因為直播本來很重要的目的就是在陪伴",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "實體活動仍在確認法規與經費",
+      "text": "被問到台北研究院進度，沈伯洋表示正在確認適用法規與經費來源，選舉補助款取得尚需時間。他提到初期可能先安排較輕鬆的實體活動。",
+      "start": 60.26,
+      "end": 65.54,
+      "evidence": "然後還有因為經費的來源等到補助款也要還要再一陣子",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "社群瀏覽量與群組傳播的限制",
+      "text": "他指出社群平台的數字是累計瀏覽量，還有一部分訊息在無法統計瀏覽次數的群組內流傳。他以此說明自己為何仍希望觸及更多群體。",
+      "start": 156.51999999999998,
+      "end": 160.0,
+      "evidence": "就是我們無法計算瀏覽次數的在群組裡面的",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "持續關注護理職場環境",
+      "text": "媒體問到先前規劃的護理師客廳會。沈伯洋說，團隊確認有醫界座談曾因颱風取消，並表示會持續關注護理人員的職場環境。",
+      "start": 319.09999999999997,
+      "end": 323.09999999999997,
+      "evidence": "然後尤其是他們職場環境的改善這件事情我們還是會持續會做",
+      "citationStatus": "matched"
+    }
+  ],
+  "conclusion": "沈伯洋把選後直播定位為與民眾保持交流的管道，並說實體活動仍在確認法規與經費。聯訪也觸及社群聲量能反映哪些選情，以及他打算繼續關注的護理職場議題。",
+  "provenance": {
+    "kind": "local-ai-summary",
+    "model": "Qwen3.8-27B-MLX-8bit",
+    "engine": "mlx-lm",
+    "engineVersion": "0.31.3",
+    "promptVersion": "article-summary-v1",
+    "generatedAt": "2026-12-18T02:31:51.441674+00:00",
+    "transcriptSha256": "be07901cfa061aee3f740e361b30628ebf380abdf57a79b4276e99cd84576cd2",
+    "inputSegments": 236,
+    "inputBlocks": 9,
+    "coverage": "full-transcript",
+    "modelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0"
+  },
+  "sourceScopeNote": "民視《全民話燒》上架的媒體聯訪，包含記者提問與沈伯洋回應，依原片範圍整理。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。"
+}

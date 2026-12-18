@@ -1,0 +1,37 @@
+{
+  "id": "BB96-cJFfz8",
+  "tags": [],
+  "transcriptStatus": "auto",
+  "originalTitle": "選後聚焦國防外交、深耕台北  沈伯洋：完全沒有討論「入閣」",
+  "channel": "自由時報電子報",
+  "date": "2026-12-13",
+  "sourceUrl": "https://www.youtube.com/watch?v=BB96-cJFfz8",
+  "metadataStatus": "imported",
+  "channelId": "UCrbctXCueK60wHFE2o8YL-Q",
+  "title": "沈伯洋餐敘前聯訪｜國防外交、深耕台北與入閣提問",
+  "referenceUrl": "https://www.youtube.com/watch?v=BB96-cJFfz8",
+  "description": "自由時報電子報於 12 月 13 日上架的圓山飯店餐敘前聯訪節錄。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。",
+  "category": "政治與公共事務",
+  "duration": 83,
+  "transcriptSource": "local-asr",
+  "transcriptProvenance": {
+    "kind": "asr-local",
+    "engine": "mlx",
+    "engineVersion": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "language": "zh",
+    "generatedAt": "2026-12-18T02:27:51.040354+00:00",
+    "inputSha256": "7104a2c7ad7158481aacb9cca762d50d036c559585f26ccfa739fcc0ba426e69",
+    "audioSelector": "bestaudio[language^=zh]",
+    "decodingOptions": {
+      "task": "transcribe",
+      "condition_on_previous_text": false
+    },
+    "modelRevision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "rawEngineOutputSha256": "b7e7a81801a4ec1edc72d9e2422b1be85e738ee5054960e3b2c4da44beed3562"
+  },
+  "publishedAt": "2026-12-13T18:27:36+08:00",
+  "formatTags": [
+    "媒體聯訪"
+  ]
+}

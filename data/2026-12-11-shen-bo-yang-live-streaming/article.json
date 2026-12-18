@@ -1,0 +1,55 @@
+{
+  "videoId": "M9JbOCYWCIw",
+  "slug": "2026-12-11-shen-bo-yang-live-streaming",
+  "status": "draft",
+  "lead": "鏡新聞的立院聯訪回放中，沈伯洋回應直播贊助、境外資金及《政治獻金法》的適用期間，也談到社工座談、年度代表字「洋」及選後志工的工作。",
+  "highlights": [
+    {
+      "title": "直播贊助與政治獻金規範",
+      "text": "沈伯洋談到境外資金可能經由多種管道流入，也說曾和立委討論是否讓《政治獻金法》適用於選舉期間以外。他指出此舉會擴大規範範圍，並牽涉《反滲透法》的適用。",
+      "start": 767.8199999999999,
+      "end": 772.8399999999999,
+      "evidence": "你無論什麼時間都會用政治獻金法來規範",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "用座談回應民眾對施政的疑問",
+      "text": "談到客廳會及社工座談，沈伯洋說民眾可能對施政有不同看法，政治人物可以利用座談直接回應。他認為這種交流有助於建立信任。",
+      "start": 849.74,
+      "end": 854.6,
+      "evidence": "我覺得有助於彼此關係的建立以及信任",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "為什麼推薦「洋」作為年度代表字",
+      "text": "沈伯洋把「洋」連結到台灣作為海洋國家，以及他所說的公民參與「洋流」。他認為這個字能表達他在當年感受到的溫暖與正向經驗。",
+      "start": 992.9,
+      "end": 999.9,
+      "evidence": "有很多公民站出來有這個洋流那它不但是溫暖而且正向",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "說明四年後志工可能面對的挑戰",
+      "text": "記者問到四年後是否再選。沈伯洋說，他是在提醒志工，科技和選戰手法都可能改變，原班人馬再度投入可能更辛苦，並明確表示自己當時沒有宣告參選。",
+      "start": 1039.32,
+      "end": 1043.96,
+      "evidence": "但是我並沒有說是我要選我只是說大家會更累",
+      "citationStatus": "matched"
+    }
+  ],
+  "conclusion": "這場聯訪記錄沈伯洋對直播贊助規範的看法，以及他為何推薦「洋」作為年度代表字。他談到用座談回應民眾對施政的不滿，並說四年後的說法是在提醒志工留意選戰方式的變化。",
+  "provenance": {
+    "kind": "local-ai-summary",
+    "model": "Qwen3.8-27B-MLX-8bit",
+    "engine": "mlx-lm",
+    "engineVersion": "0.31.3",
+    "promptVersion": "article-summary-v1",
+    "generatedAt": "2026-12-18T02:30:56.852273+00:00",
+    "transcriptSha256": "e6abd9a50ab7eb3d503a0408fffeb81d2964f9a151bfe0fb7b0c16b3284b5a96",
+    "inputSegments": 449,
+    "inputBlocks": 24,
+    "coverage": "full-transcript",
+    "modelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0"
+  },
+  "sourceScopeNote": "鏡新聞在立法院的媒體聯訪回放，含記者提問與現場等候。發言依原片脈絡呈現。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。約 3:19 至 9:41 音訊辨識不可靠，稿內保留時間標記。"
+}

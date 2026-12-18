@@ -1,0 +1,55 @@
+{
+  "videoId": "b61veBj9mmc",
+  "slug": "2026-12-08-happy-b-day-live-stream",
+  "status": "draft",
+  "lead": "沈伯洋在《Happy ㄅ’s Day》首集談選後生活，介紹民主教育繪本及《自由的窄廊》，也在直播中試玩台灣團隊開發的《阿雷塔》。節目後段回到公共議題，他以成功市場電梯拆除爭議談地方溝通。",
+  "highlights": [
+    {
+      "title": "用繪本談投票與民主制度",
+      "text": "沈伯洋介紹《去投票吧》等繪本，分享如何用孩子容易理解的故事談投票選擇、民主制度及其可能遇到的問題。",
+      "start": 1157.078,
+      "end": 1162.55,
+      "evidence": "它可以用很簡單的方式跟自己的小孩說到底什麼叫民主制度",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "從《自由的窄廊》談國家權力",
+      "text": "沈伯洋用野百合、太陽花及青鳥行動說明，他如何理解公民參與對國家權力的制衡，也把選後的洋流放在這段脈絡裡討論。",
+      "start": 1720.908,
+      "end": 1727.415,
+      "evidence": "所有的這些台灣歷史上的運動其實很多時候就是要去節制這個國家的權力",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "試玩台灣團隊製作的《阿雷塔》",
+      "text": "他在直播中試玩《阿雷塔》，並提到希望透過直播讓觀眾接觸台灣團隊的作品，也增加本地遊戲被海外玩家看見的機會。",
+      "start": 2693.58,
+      "end": 2698.985,
+      "evidence": "我們選了一個遊戲想要來玩給大家看我們選了《阿雷塔》",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "以成功市場電梯談地方溝通",
+      "text": "沈伯洋回顧成功市場電梯改建與拆除引發的爭議，提到附近居民對景觀的疑慮。他主張讓各方坐下來討論，尋找能調和居民意見的做法。",
+      "start": 4766.417,
+      "end": 4769.821,
+      "evidence": "這件事情要怎麼解決當然政治就是要調和大家嘛",
+      "citationStatus": "matched"
+    }
+  ],
+  "conclusion": "首集把民主教育與日常興趣放進同一場直播。沈伯洋從繪本、民主運動及《自由的窄廊》談公共參與，接著試玩台灣遊戲，最後用成功市場電梯爭議說明他對市政協調的看法。",
+  "provenance": {
+    "kind": "local-ai-summary",
+    "model": "Qwen3.8-27B-MLX-8bit",
+    "engine": "mlx-lm",
+    "engineVersion": "0.31.3",
+    "promptVersion": "article-summary-v1",
+    "generatedAt": "2026-12-18T02:33:12.984077+00:00",
+    "transcriptSha256": "5c7e74de8c96ecc264bca92afa39cd9b040e9ec4227612316449d708b8266e31",
+    "inputSegments": 2555,
+    "inputBlocks": 80,
+    "coverage": "full-transcript",
+    "modelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0"
+  },
+  "sourceScopeNote": "沈伯洋 Puma 官方頻道於台灣時間 2026 年 12 月 8 日播出的個人直播首集，收錄官方回放。逐字稿採用原頻道中文字幕。原頻道字幕自約 7:00 開始，保留原片時間碼。"
+}

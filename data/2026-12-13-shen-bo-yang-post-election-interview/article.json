@@ -1,0 +1,47 @@
+{
+  "videoId": "BB96-cJFfz8",
+  "slug": "2026-12-13-shen-bo-yang-post-election-interview",
+  "status": "draft",
+  "lead": "自由時報在圓山飯店餐敘前訪問沈伯洋。他回應入閣提問，說目前聚焦立法院國防外交及深耕台北，也談到選後如何延續地方政策與在地連結。聯訪最後談及他在高雄參加演唱會的感受。",
+  "highlights": [
+    {
+      "title": "入閣提問與立委工作重心",
+      "text": "被問到是否和主席討論過入閣，沈伯洋說目前未討論此事。他表示現在的任務是民意代表，將繼續聚焦立法院國防外交工作。",
+      "start": 5.4,
+      "end": 8.2,
+      "evidence": "目前是完全沒有討論到這件事",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "延續地方政策與在地連結",
+      "text": "沈伯洋提到，即使選舉結果未如預期，也可以討論中央如何協助各縣市落實合適的政策。他也把維持競選期間建立的在地連結視為後續工作。",
+      "start": 30.66,
+      "end": 34.6,
+      "evidence": "中央有什麼可以協助的然後要怎樣在每一個縣市來落實",
+      "citationStatus": "matched"
+    },
+    {
+      "title": "選後參加演唱會的感受",
+      "text": "他回憶前一晚在高雄看演唱會，說現場讓他感受到支持，也分享自己覺得音樂劇、表演和演唱會能讓人稍微放鬆。",
+      "start": 61.6,
+      "end": 64.08,
+      "evidence": "其實真的都是能夠稍微比較舒緩身心",
+      "citationStatus": "matched"
+    }
+  ],
+  "conclusion": "沈伯洋在這段聯訪中說明目前的立委工作重心，也希望討論中央如何協助各縣市採用合適的政策。他另外分享選後參加演唱會、接觸支持者的經驗。",
+  "provenance": {
+    "kind": "local-ai-summary",
+    "model": "Qwen3.8-27B-MLX-8bit",
+    "engine": "mlx-lm",
+    "engineVersion": "0.31.3",
+    "promptVersion": "article-summary-v1",
+    "generatedAt": "2026-12-18T02:30:02.281251+00:00",
+    "transcriptSha256": "e4dec25990ba475eaab8adf9da44b0d4d1c97c26c9ce24c15e6cec743f4c71e8",
+    "inputSegments": 44,
+    "inputBlocks": 2,
+    "coverage": "full-transcript",
+    "modelRevision": "241ebb5f1d60b122fd653da658836a55feb9e2b0"
+  },
+  "sourceScopeNote": "自由時報電子報於 12 月 13 日上架的圓山飯店餐敘前聯訪節錄。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。"
+}

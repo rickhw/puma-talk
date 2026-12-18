@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T06:22:49.676081+00:00",
+  "updatedAt": "2026-12-18T02:29:04.699913+00:00",
   "priorityYear": 2026,
   "sources": [
     "https://vocus.cc/article/6ad8d562fd89780001e98adb",
@@ -9,6 +9,100 @@
   ],
   "note": "候選影片數不等於專訪場次；分段影片可能屬於同一場訪談。原有日期以原頻道 upload_date 為準；11/04 新增兩支依 timestamp 換算台灣發布日期，另保留 youtubeUploadDate。",
   "candidates": [
+    {
+      "id": "b61veBj9mmc",
+      "title": "再次出發開直播又想幹嘛沈伯洋｜Happy ㄅ‘s Day",
+      "displayTitle": "《Happy ㄅ’s Day》第 1 集｜再次出發開直播",
+      "category": "文化與閱讀",
+      "channel": "沈伯洋Puma",
+      "channelId": "UC49EKUpNvS_fzdk5SKvipQg",
+      "uploadDate": "20261208",
+      "duration": 5370,
+      "url": "https://www.youtube.com/watch?v=b61veBj9mmc",
+      "sourceUrl": "https://www.youtube.com/watch?v=b61veBj9mmc",
+      "referenceUrl": "https://www.youtube.com/watch?v=b61veBj9mmc",
+      "decision": "include",
+      "reason": "依上週掃描結果指定上架原片。",
+      "sourceScopeNote": "沈伯洋 Puma 官方頻道於台灣時間 2026 年 12 月 8 日播出的個人直播首集，收錄官方回放。逐字稿採用原頻道中文字幕。原頻道字幕自約 7:00 開始，保留原片時間碼。",
+      "formatTags": [
+        "個人直播"
+      ],
+      "spokenLanguage": "zh",
+      "audioLanguage": "zh-Hant",
+      "liveStartedAt": "2026-12-08T20:35:14+08:00",
+      "publishedAt": "2026-12-08T22:11:15+08:00",
+      "status": "source-imported"
+    },
+    {
+      "id": "ogmBa2fuUOY",
+      "title": "選後新計畫「每周二直播」　沈伯洋親曝內容規劃：多多陪伴大家｜#全民話燒",
+      "displayTitle": "沈伯洋聯訪｜每週直播與選後活動規劃",
+      "category": "政治與公共事務",
+      "channel": "全民話燒",
+      "channelId": "UC509MeWZhuAuqXaJPraaZtw",
+      "uploadDate": "20261208",
+      "duration": 557,
+      "url": "https://www.youtube.com/watch?v=ogmBa2fuUOY",
+      "sourceUrl": "https://www.youtube.com/watch?v=ogmBa2fuUOY",
+      "referenceUrl": "https://www.youtube.com/watch?v=ogmBa2fuUOY",
+      "decision": "include",
+      "reason": "依上週掃描結果指定上架原片。",
+      "sourceScopeNote": "民視《全民話燒》上架的媒體聯訪，包含記者提問與沈伯洋回應，依原片範圍整理。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。",
+      "formatTags": [
+        "媒體聯訪"
+      ],
+      "spokenLanguage": "zh",
+      "audioLanguage": "zh-Hant",
+      "publishedAt": "2026-12-08T15:15:12+08:00",
+      "status": "source-imported"
+    },
+    {
+      "id": "M9JbOCYWCIw",
+      "title": "直播／直播收200萬抖內爭議延燒　沈伯洋立院最新回應｜20261211",
+      "displayTitle": "沈伯洋立院聯訪｜直播贊助與年度代表字「洋」",
+      "category": "政治與公共事務",
+      "channel": "鏡新聞",
+      "channelId": "UC4LjkybVKXCDlneVXlKAbmw",
+      "uploadDate": "20261211",
+      "duration": 1819,
+      "url": "https://www.youtube.com/watch?v=M9JbOCYWCIw",
+      "sourceUrl": "https://www.youtube.com/watch?v=M9JbOCYWCIw",
+      "referenceUrl": "https://www.youtube.com/watch?v=M9JbOCYWCIw",
+      "decision": "include",
+      "reason": "依上週掃描結果指定上架原片。",
+      "sourceScopeNote": "鏡新聞在立法院的媒體聯訪回放，含記者提問與現場等候。發言依原片脈絡呈現。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。約 3:19 至 9:41 音訊辨識不可靠，稿內保留時間標記。",
+      "formatTags": [
+        "媒體聯訪"
+      ],
+      "spokenLanguage": "zh",
+      "audioLanguage": "zh-Hant",
+      "liveStartedAt": "2026-12-11T09:30:22+08:00",
+      "publishedAt": "2026-12-11T10:06:28+08:00",
+      "status": "source-imported"
+    },
+    {
+      "id": "BB96-cJFfz8",
+      "title": "選後聚焦國防外交、深耕台北  沈伯洋：完全沒有討論「入閣」",
+      "displayTitle": "沈伯洋餐敘前聯訪｜國防外交、深耕台北與入閣提問",
+      "category": "政治與公共事務",
+      "channel": "自由時報電子報",
+      "channelId": "UCrbctXCueK60wHFE2o8YL-Q",
+      "uploadDate": "20261213",
+      "duration": 83,
+      "url": "https://www.youtube.com/watch?v=BB96-cJFfz8",
+      "sourceUrl": "https://www.youtube.com/watch?v=BB96-cJFfz8",
+      "referenceUrl": "https://www.youtube.com/watch?v=BB96-cJFfz8",
+      "decision": "include",
+      "reason": "依上週掃描結果指定上架原片。",
+      "sourceScopeNote": "自由時報電子報於 12 月 13 日上架的圓山飯店餐敘前聯訪節錄。逐字稿使用中文原音辨識，未經全篇人工聆聽覆核。",
+      "formatTags": [
+        "媒體聯訪"
+      ],
+      "spokenLanguage": "zh",
+      "audioLanguage": "zh-Hant",
+      "publishedAt": "2026-12-13T18:27:36+08:00",
+      "status": "source-imported"
+    },
     {
       "id": "5AWG40cAv4k",
       "title": "沈伯洋專訪！中共認知戰升級！你看不到的假訊息才最可怕？疑美論、國防預算與台灣國安危機",
